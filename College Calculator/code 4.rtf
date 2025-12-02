@@ -1,0 +1,30 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2822
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 \\<!DOCTYPE html>\
+<html>\
+<head>\
+  <title>TrueTuition Calculator</title>\
+  <link rel="stylesheet" href="styles.css">\
+</head>\
+<body>\
+  <h1>TrueTuition College Cost & Scholarship Calculator</h1>\
+\
+  <form id="calculatorForm">\
+    <label>GPA: <input type="number" step="0.01" min="0" max="4" name="gpa" required></label><br>\
+    <label>Family Income: <input type="number" name="income" required></label><br>\
+    <label>State: <input type="text" name="state" required></label><br>\
+    <label>Upload CSV (optional): <input type="file" id="csvUpload"></label><br>\
+    <button type="submit">Calculate</button>\
+  </form>\
+\
+  <div id="results"></div>\
+\
+  <script src="app.js"></script>\
+</body>\
+</html>\
+}
