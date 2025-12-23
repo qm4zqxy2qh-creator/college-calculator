@@ -2,10 +2,14 @@ import { useEffect } from "react";
 import "./App.css";
 import { BrowserRouter, Routes, Route, Link } from "react-router-dom";
 import { GraduationCap, Calculator, Award, Info } from "lucide-react";
+import { Toaster } from "./components/ui/sonner";
 import Home from "./pages/Home";
 import CalculatorPage from "./pages/Calculator";
 import Scholarships from "./pages/Scholarships";
 import About from "./pages/About";
+import Terms from "./pages/Terms";
+import Privacy from "./pages/Privacy";
+import Contact from "./pages/Contact";
 
 const Navigation = () => {
   return (
