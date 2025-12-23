@@ -31,7 +31,8 @@ const Calculator = () => {
       formData.college,
       Number(formData.scholarships) || 0,
       Number(formData.grants) || 0,
-      Number(formData.loans) || 0
+      Number(formData.loans) || 0,
+      Number(formData.savings) || 0
     );
 
     if (!costData) return;
