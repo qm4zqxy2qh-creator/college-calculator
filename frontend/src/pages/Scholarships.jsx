@@ -10,6 +10,7 @@ import { matchScholarships } from '../mock';
 const Scholarships = () => {
   const [formData, setFormData] = useState({
     gpa: '',
+    satScore: '',
     major: 'any',
     state: '',
     income: '',
@@ -23,6 +24,7 @@ const Scholarships = () => {
     e.preventDefault();
     const results = matchScholarships(
       Number(formData.gpa),
+      Number(formData.satScore),
       formData.major,
       formData.state,
       Number(formData.income),
