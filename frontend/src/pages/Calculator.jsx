@@ -153,7 +153,7 @@ const Calculator = () => {
                 </Select>
               </div>
 
-              <div className="grid md:grid-cols-3 gap-6">
+              <div className="grid md:grid-cols-4 gap-6">
                 <div className="space-y-2">
                   <Label htmlFor="scholarships" className="text-slate-300">Annual Scholarships ($)</Label>
                   <Input
@@ -174,6 +174,18 @@ const Calculator = () => {
                     placeholder="5000"
                     value={formData.grants}
                     onChange={(e) => setFormData({...formData, grants: e.target.value})}
+                    className="bg-slate-800 border-slate-700 text-white"
+                  />
+                </div>
+
+                <div className="space-y-2">
+                  <Label htmlFor="savings" className="text-slate-300">College Savings ($)</Label>
+                  <Input
+                    id="savings"
+                    type="number"
+                    placeholder="20000"
+                    value={formData.savings}
+                    onChange={(e) => setFormData({...formData, savings: e.target.value})}
                     className="bg-slate-800 border-slate-700 text-white"
                   />
                 </div>
