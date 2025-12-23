@@ -250,11 +250,24 @@ const Calculator = () => {
                     <p className="text-4xl font-bold text-emerald-400">
                       ${results.annualNetCost.toLocaleString()}
                     </p>
-                    <div className="mt-6">
-                      <p className="text-slate-400 mb-2">4-Year Total</p>
-                      <p className="text-2xl font-semibold text-white">
-                        ${results.fourYearCost.toLocaleString()}
-                      </p>
+                    <div className="mt-6 space-y-3">
+                      <div>
+                        <p className="text-slate-400 mb-2">4-Year Total</p>
+                        <p className="text-2xl font-semibold text-white">
+                          ${results.fourYearCost.toLocaleString()}
+                        </p>
+                      </div>
+                      {results.savings > 0 && (
+                        <div className="pt-3 border-t border-slate-700">
+                          <p className="text-slate-400 mb-2">After College Savings</p>
+                          <p className="text-2xl font-semibold text-emerald-400">
+                            ${results.fourYearCostAfterSavings.toLocaleString()}
+                          </p>
+                          <p className="text-sm text-slate-500 mt-1">
+                            (Savings applied: ${results.savings.toLocaleString()})
+                          </p>
+                        </div>
+                      )}
                     </div>
                   </div>
                 </div>
