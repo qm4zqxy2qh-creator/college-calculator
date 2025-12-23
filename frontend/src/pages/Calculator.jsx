@@ -92,18 +92,21 @@ const Calculator = () => {
 
       <div className="container mx-auto px-6 py-16 relative z-10">
         <div className="max-w-6xl mx-auto">
-          {/* Header */}
-          <div className="text-center mb-16">
-            <div className="w-20 h-20 bg-gradient-to-br from-emerald-500/20 to-cyan-500/10 rounded-2xl flex items-center justify-center mx-auto mb-6 shadow-lg shadow-emerald-500/10">
-              <CalcIcon className="w-10 h-10 text-emerald-400" />
+          {/* Important Notice Banner */}
+          <div className="bg-amber-500/10 border border-amber-500/30 rounded-xl p-6 mb-8">
+            <div className="flex items-start gap-4">
+              <AlertTriangle className="w-6 h-6 text-amber-400 flex-shrink-0 mt-1" />
+              <div>
+                <h3 className="text-lg font-semibold text-amber-400 mb-2">Important: This Tool Uses Mock Data</h3>
+                <p className="text-slate-300 leading-relaxed">
+                  Currently, this calculator uses sample college cost data for demonstration purposes. <strong className="text-white">Do not rely on these estimates for actual financial decisions.</strong> Always contact college financial aid offices directly for official cost information and verify all data before making any commitments.
+                </p>
+              </div>
             </div>
-            <h1 className="text-6xl font-bold text-white mb-6 tracking-tight">
-              College Cost Calculator
-            </h1>
-            <p className="text-xl text-slate-300 max-w-2xl mx-auto">
-              Calculate your true net cost and discover if a college is financially sustainable
-            </p>
           </div>
+
+          {/* Header */}
+          <div className="text-center mb-16\">\n            <div className=\"w-20 h-20 bg-gradient-to-br from-emerald-500/20 to-cyan-500/10 rounded-2xl flex items-center justify-center mx-auto mb-6 shadow-lg shadow-emerald-500/10\">\n              <CalcIcon className=\"w-10 h-10 text-emerald-400\" />\n            </div>\n            <h1 className=\"text-6xl font-bold text-white mb-6 tracking-tight\">\n              College Cost Calculator\n            </h1>\n            <p className=\"text-xl text-slate-300 max-w-2xl mx-auto\">\n              Calculate your true net cost and discover if a college is financially sustainable\n            </p>\n          </div>
 
           {/* Calculator Form */}
           <Card className="bg-gradient-to-br from-slate-900/90 to-slate-900/50 backdrop-blur-sm border-slate-800/50 p-10 mb-10 shadow-2xl hover:shadow-emerald-500/5 transition-shadow duration-500">
