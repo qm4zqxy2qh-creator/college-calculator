@@ -56,7 +56,7 @@ const Scholarships = () => {
           {/* Search Form */}
           <Card className="bg-gradient-to-br from-slate-900/90 to-slate-900/50 backdrop-blur-sm border-slate-800/50 p-10 mb-10 shadow-2xl hover:shadow-emerald-500/5 transition-shadow duration-500">
             <form onSubmit={handleSearch} className="space-y-8">
-              <div className="grid md:grid-cols-3 gap-8">
+              <div className="grid md:grid-cols-4 gap-8">
                 <div className="space-y-3">
                   <Label htmlFor="gpa" className="text-slate-200 text-base font-medium">GPA (4.0 scale)</Label>
                   <Input
@@ -89,6 +89,67 @@ const Scholarships = () => {
                 </div>
 
                 <div className="space-y-3">
+                  <Label htmlFor="state" className="text-slate-200 text-base font-medium">State</Label>
+                  <Select value={formData.state} onValueChange={(value) => setFormData({...formData, state: value})}>
+                    <SelectTrigger className="bg-slate-800/80 border-slate-700 text-white h-12 hover:border-emerald-500/50 transition-colors">
+                      <SelectValue placeholder="Select your state" />
+                    </SelectTrigger>
+                    <SelectContent className="bg-slate-800 border-slate-700 max-h-[300px]">
+                      <SelectItem value="Alabama" className="text-white">Alabama</SelectItem>
+                      <SelectItem value="Alaska" className="text-white">Alaska</SelectItem>
+                      <SelectItem value="Arizona" className="text-white">Arizona</SelectItem>
+                      <SelectItem value="Arkansas" className="text-white">Arkansas</SelectItem>
+                      <SelectItem value="California" className="text-white">California</SelectItem>
+                      <SelectItem value="Colorado" className="text-white">Colorado</SelectItem>
+                      <SelectItem value="Connecticut" className="text-white">Connecticut</SelectItem>
+                      <SelectItem value="Delaware" className="text-white">Delaware</SelectItem>
+                      <SelectItem value="Florida" className="text-white">Florida</SelectItem>
+                      <SelectItem value="Georgia" className="text-white">Georgia</SelectItem>
+                      <SelectItem value="Hawaii" className="text-white">Hawaii</SelectItem>
+                      <SelectItem value="Idaho" className="text-white">Idaho</SelectItem>
+                      <SelectItem value="Illinois" className="text-white">Illinois</SelectItem>
+                      <SelectItem value="Indiana" className="text-white">Indiana</SelectItem>
+                      <SelectItem value="Iowa" className="text-white">Iowa</SelectItem>
+                      <SelectItem value="Kansas" className="text-white">Kansas</SelectItem>
+                      <SelectItem value="Kentucky" className="text-white">Kentucky</SelectItem>
+                      <SelectItem value="Louisiana" className="text-white">Louisiana</SelectItem>
+                      <SelectItem value="Maine" className="text-white">Maine</SelectItem>
+                      <SelectItem value="Maryland" className="text-white">Maryland</SelectItem>
+                      <SelectItem value="Massachusetts" className="text-white">Massachusetts</SelectItem>
+                      <SelectItem value="Michigan" className="text-white">Michigan</SelectItem>
+                      <SelectItem value="Minnesota" className="text-white">Minnesota</SelectItem>
+                      <SelectItem value="Mississippi" className="text-white">Mississippi</SelectItem>
+                      <SelectItem value="Missouri" className="text-white">Missouri</SelectItem>
+                      <SelectItem value="Montana" className="text-white">Montana</SelectItem>
+                      <SelectItem value="Nebraska" className="text-white">Nebraska</SelectItem>
+                      <SelectItem value="Nevada" className="text-white">Nevada</SelectItem>
+                      <SelectItem value="New Hampshire" className="text-white">New Hampshire</SelectItem>
+                      <SelectItem value="New Jersey" className="text-white">New Jersey</SelectItem>
+                      <SelectItem value="New Mexico" className="text-white">New Mexico</SelectItem>
+                      <SelectItem value="New York" className="text-white">New York</SelectItem>
+                      <SelectItem value="North Carolina" className="text-white">North Carolina</SelectItem>
+                      <SelectItem value="North Dakota" className="text-white">North Dakota</SelectItem>
+                      <SelectItem value="Ohio" className="text-white">Ohio</SelectItem>
+                      <SelectItem value="Oklahoma" className="text-white">Oklahoma</SelectItem>
+                      <SelectItem value="Oregon" className="text-white">Oregon</SelectItem>
+                      <SelectItem value="Pennsylvania" className="text-white">Pennsylvania</SelectItem>
+                      <SelectItem value="Rhode Island" className="text-white">Rhode Island</SelectItem>
+                      <SelectItem value="South Carolina" className="text-white">South Carolina</SelectItem>
+                      <SelectItem value="South Dakota" className="text-white">South Dakota</SelectItem>
+                      <SelectItem value="Tennessee" className="text-white">Tennessee</SelectItem>
+                      <SelectItem value="Texas" className="text-white">Texas</SelectItem>
+                      <SelectItem value="Utah" className="text-white">Utah</SelectItem>
+                      <SelectItem value="Vermont" className="text-white">Vermont</SelectItem>
+                      <SelectItem value="Virginia" className="text-white">Virginia</SelectItem>
+                      <SelectItem value="Washington" className="text-white">Washington</SelectItem>
+                      <SelectItem value="West Virginia" className="text-white">West Virginia</SelectItem>
+                      <SelectItem value="Wisconsin" className="text-white">Wisconsin</SelectItem>
+                      <SelectItem value="Wyoming" className="text-white">Wyoming</SelectItem>
+                    </SelectContent>
+                  </Select>
+                </div>
+
+                <div className="space-y-3">
                   <Label htmlFor="income" className="text-slate-200 text-base font-medium">Annual Family Income ($)</Label>
                   <Input
                     id="income"
@@ -99,58 +160,6 @@ const Scholarships = () => {
                     className="bg-slate-800/80 border-slate-700 text-white h-12 hover:border-emerald-500/50 transition-colors"
                     required
                   />
-                </div>
-              </div>
-
-              <div className="grid md:grid-cols-3 gap-8">
-                <div className="space-y-3">
-                  <Label htmlFor="state" className="text-slate-200 text-base font-medium">State</Label>
-                  <Select value={formData.state} onValueChange={(value) => setFormData({...formData, state: value})}>
-                    <SelectTrigger className="bg-slate-800/80 border-slate-700 text-white h-12 hover:border-emerald-500/50 transition-colors">
-                      <SelectValue placeholder="Select your state" />
-                    </SelectTrigger>
-                    <SelectContent className="bg-slate-800 border-slate-700">
-                      <SelectItem value="California" className="text-white">California</SelectItem>
-                      <SelectItem value="Texas" className="text-white">Texas</SelectItem>
-                      <SelectItem value="Florida" className="text-white">Florida</SelectItem>
-                      <SelectItem value="New York" className="text-white">New York</SelectItem>
-                      <SelectItem value="Illinois" className="text-white">Illinois</SelectItem>
-                      <SelectItem value="Georgia" className="text-white">Georgia</SelectItem>
-                      <SelectItem value="Virginia" className="text-white">Virginia</SelectItem>
-                      <SelectItem value="North Carolina" className="text-white">North Carolina</SelectItem>
-                      <SelectItem value="Other" className="text-white">Other State</SelectItem>
-                    </SelectContent>
-                  </Select>
-                </div>
-
-                <div className="space-y-3">
-                  <Label htmlFor="major" className="text-slate-200 text-base font-medium">Intended Major</Label>
-                  <Select value={formData.major} onValueChange={(value) => setFormData({...formData, major: value})}>
-                    <SelectTrigger className="bg-slate-800/80 border-slate-700 text-white h-12 hover:border-emerald-500/50 transition-colors">
-                      <SelectValue placeholder="Any major" />
-                    </SelectTrigger>
-                    <SelectContent className="bg-slate-800 border-slate-700">
-                      <SelectItem value="any" className="text-white">Any major</SelectItem>
-                      <SelectItem value="Economics" className="text-white">Economics</SelectItem>
-                      <SelectItem value="Finance" className="text-white">Finance</SelectItem>
-                      <SelectItem value="Engineering" className="text-white">Engineering</SelectItem>
-                      <SelectItem value="Business" className="text-white">Business</SelectItem>
-                    </SelectContent>
-                  </Select>
-                </div>
-
-                <div className="space-y-3">
-                  <Label htmlFor="demographic" className="text-slate-200 text-base font-medium">Demographic Category</Label>
-                  <Select value={formData.demographic} onValueChange={(value) => setFormData({...formData, demographic: value})}>
-                    <SelectTrigger className="bg-slate-800/80 border-slate-700 text-white h-12 hover:border-emerald-500/50 transition-colors">
-                      <SelectValue placeholder="Select category" />
-                    </SelectTrigger>
-                    <SelectContent className="bg-slate-800 border-slate-700">
-                      <SelectItem value="any" className="text-white">Any</SelectItem>
-                      <SelectItem value="urm" className="text-white">Underrepresented Minority</SelectItem>
-                      <SelectItem value="low" className="text-white">Low Income</SelectItem>
-                    </SelectContent>
-                  </Select>
                 </div>
               </div>
 
