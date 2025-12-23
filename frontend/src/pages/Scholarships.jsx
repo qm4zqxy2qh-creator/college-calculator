@@ -54,7 +54,17 @@ const Scholarships = () => {
           </div>
 
           {/* Header */}
-          <div className="text-center mb-16">\n            <div className=\"w-20 h-20 bg-gradient-to-br from-emerald-500/20 to-cyan-500/10 rounded-2xl flex items-center justify-center mx-auto mb-6 shadow-lg shadow-emerald-500/10\">\n              <Award className=\"w-10 h-10 text-emerald-400\" />\n            </div>\n            <h1 className=\"text-6xl font-bold text-white mb-6 tracking-tight\">\n              Scholarship Matcher\n            </h1>\n            <p className=\"text-xl text-slate-300 max-w-2xl mx-auto\">\n              Find real, verified scholarships that match your profile\n            </p>\n          </div>
+          <div className="text-center mb-16">
+            <div className="w-20 h-20 bg-gradient-to-br from-emerald-500/20 to-cyan-500/10 rounded-2xl flex items-center justify-center mx-auto mb-6 shadow-lg shadow-emerald-500/10">
+              <Award className="w-10 h-10 text-emerald-400" />
+            </div>
+            <h1 className="text-6xl font-bold text-white mb-6 tracking-tight">
+              Scholarship Matcher
+            </h1>
+            <p className="text-xl text-slate-300 max-w-2xl mx-auto">
+              Find real, verified scholarships that match your profile
+            </p>
+          </div>
 
           {/* Search Form */}
           <Card className="bg-gradient-to-br from-slate-900/90 to-slate-900/50 backdrop-blur-sm border-slate-800/50 p-10 mb-10 shadow-2xl hover:shadow-emerald-500/5 transition-shadow duration-500">
