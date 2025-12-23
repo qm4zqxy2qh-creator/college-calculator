@@ -115,6 +115,42 @@ export const mockColleges = {
     a: 23,
     r: "Top 30",
     majors: ["Finance", "Business Administration", "Economics"]
+  },
+  "Vanderbilt University": {
+    t: 60000, h: 18500, m: 7300, f: 2900,
+    a: 7,
+    r: "Top 20",
+    majors: ["Economics", "Finance", "Business"]
+  },
+  "Carnegie Mellon": {
+    t: 62000, h: 19000, m: 7500, f: 2800,
+    a: 11,
+    r: "Top 30",
+    majors: ["Economics", "Business Administration", "Statistics"]
+  },
+  "Emory University": {
+    t: 58000, h: 17500, m: 7100, f: 2700,
+    a: 11,
+    r: "Top 30",
+    majors: ["Economics", "Business", "Finance"]
+  },
+  "Boston University": {
+    t: 61000, h: 19000, m: 7400, f: 2900,
+    a: 14,
+    r: "Top 40",
+    majors: ["Economics", "Business Administration", "Finance"]
+  },
+  "University of Wisconsin": {
+    t: 43000, h: 15500, m: 6700, f: 2400,
+    a: 49,
+    r: "Top 40",
+    majors: ["Economics", "Finance", "Business"]
+  },
+  "University of Texas Austin": {
+    t: 42000, h: 14500, m: 6500, f: 2300,
+    a: 29,
+    r: "Top 40",
+    majors: ["Economics", "Finance", "Business"]
   }
 };
 
