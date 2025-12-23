@@ -44,20 +44,51 @@ const Footer = () => {
   return (
     <footer className="border-t border-slate-800 bg-slate-950 py-12">
       <div className="container mx-auto px-6">
-        <div className="max-w-4xl mx-auto text-center">
-          <div className="flex items-center justify-center gap-2 mb-4">
-            <GraduationCap className="w-5 h-5 text-emerald-400" />
-            <span className="font-bold text-white">CollegeTrue</span>
+        <div className="max-w-6xl mx-auto">
+          <div className="grid md:grid-cols-4 gap-8 mb-8">
+            <div>
+              <div className="flex items-center gap-2 mb-4">
+                <GraduationCap className="w-5 h-5 text-emerald-400" />
+                <span className="font-bold text-white">CollegeTrue</span>
+              </div>
+              <p className="text-slate-400 text-sm">
+                Making college affordability transparent through data-driven insights.
+              </p>
+            </div>
+            
+            <div>
+              <h3 className="font-semibold text-white mb-3">Tools</h3>
+              <ul className="space-y-2 text-sm">
+                <li><Link to="/calculator" className="text-slate-400 hover:text-emerald-400 transition-colors">Cost Calculator</Link></li>
+                <li><Link to="/scholarships" className="text-slate-400 hover:text-emerald-400 transition-colors">Scholarship Matcher</Link></li>
+              </ul>
+            </div>
+            
+            <div>
+              <h3 className="font-semibold text-white mb-3">About</h3>
+              <ul className="space-y-2 text-sm">
+                <li><Link to="/about" className="text-slate-400 hover:text-emerald-400 transition-colors">Our Mission</Link></li>
+                <li><Link to="/contact" className="text-slate-400 hover:text-emerald-400 transition-colors">Contact Us</Link></li>
+              </ul>
+            </div>
+            
+            <div>
+              <h3 className="font-semibold text-white mb-3">Legal</h3>
+              <ul className="space-y-2 text-sm">
+                <li><Link to="/terms" className="text-slate-400 hover:text-emerald-400 transition-colors">Terms of Service</Link></li>
+                <li><Link to="/privacy" className="text-slate-400 hover:text-emerald-400 transition-colors">Privacy Policy</Link></li>
+              </ul>
+            </div>
           </div>
-          <p className="text-slate-400 text-sm mb-4">
-            Making college affordability transparent through data-driven insights.
-          </p>
-          <p className="text-slate-500 text-xs">
-            © {new Date().getFullYear()} CollegeTrue. All rights reserved.
-          </p>
-          <p className="text-slate-500 text-xs mt-2">
-            This tool provides estimates and should not be considered financial advice. Always verify information with official college financial aid offices.
-          </p>
+          
+          <div className="border-t border-slate-800 pt-8 text-center">
+            <p className="text-slate-500 text-xs mb-2">
+              © {new Date().getFullYear()} CollegeTrue. All rights reserved.
+            </p>
+            <p className="text-slate-500 text-xs max-w-3xl mx-auto">
+              <strong className="text-amber-400">Important Disclaimer:</strong> This tool provides estimates and should not be considered financial advice. Always verify information with official college financial aid offices before making decisions.
+            </p>
+          </div>
         </div>
       </div>
     </footer>
