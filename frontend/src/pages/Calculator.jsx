@@ -221,99 +221,119 @@ const Calculator = () => {
 
           {/* Results */}
           {results && (
-            <div className="space-y-6">
+            <div className="space-y-8 animate-in fade-in duration-700">
               {/* Cost Breakdown */}
-              <Card className="bg-slate-900/50 border-slate-800 p-8">
-                <h2 className="text-2xl font-bold text-white mb-6">Cost Analysis</h2>
-                <div className="grid md:grid-cols-2 gap-8">
-                  <div>
-                    <p className="text-slate-400 mb-2">Sticker Price (Annual)</p>
-                    <p className="text-4xl font-bold text-white">
-                      ${results.stickerPrice.toLocaleString()}
-                    </p>
-                    <div className="mt-4 space-y-2 text-sm">
-                      <div className="flex justify-between">
+              <Card className="bg-gradient-to-br from-slate-900/90 to-slate-900/50 backdrop-blur-sm border-slate-800/50 p-10 shadow-2xl hover:shadow-emerald-500/5 transition-shadow duration-500">
+                <h2 className="text-3xl font-bold text-white mb-8 flex items-center gap-3">
+                  <div className="w-10 h-10 bg-emerald-500/10 rounded-lg flex items-center justify-center">
+                    <CalcIcon className="w-5 h-5 text-emerald-400" />
+                  </div>
+                  Cost Analysis
+                </h2>
+                <div className="grid md:grid-cols-2 gap-10">
+                  <div className="space-y-6">
+                    <div>
+                      <p className="text-slate-400 mb-3 text-sm uppercase tracking-wide">Sticker Price (Annual)</p>
+                      <p className="text-5xl font-bold text-white mb-6">
+                        ${results.stickerPrice.toLocaleString()}
+                      </p>
+                    </div>
+                    <div className="space-y-4">
+                      <div className="flex justify-between items-center p-3 bg-slate-800/50 rounded-lg">
                         <span className="text-slate-400">Tuition</span>
-                        <span className="text-slate-300">${results.breakdown.tuition.toLocaleString()}</span>
+                        <span className="text-slate-200 font-semibold">${results.breakdown.tuition.toLocaleString()}</span>
                       </div>
-                      <div className="flex justify-between">
+                      <div className="flex justify-between items-center p-3 bg-slate-800/50 rounded-lg">
                         <span className="text-slate-400">Housing</span>
-                        <span className="text-slate-300">${results.breakdown.housing.toLocaleString()}</span>
+                        <span className="text-slate-200 font-semibold">${results.breakdown.housing.toLocaleString()}</span>
                       </div>
-                      <div className="flex justify-between">
+                      <div className="flex justify-between items-center p-3 bg-slate-800/50 rounded-lg">
                         <span className="text-slate-400">Meals</span>
-                        <span className="text-slate-300">${results.breakdown.meals.toLocaleString()}</span>
+                        <span className="text-slate-200 font-semibold">${results.breakdown.meals.toLocaleString()}</span>
                       </div>
-                      <div className="flex justify-between">
+                      <div className="flex justify-between items-center p-3 bg-slate-800/50 rounded-lg">
                         <span className="text-slate-400">Fees</span>
-                        <span className="text-slate-300">${results.breakdown.fees.toLocaleString()}</span>
+                        <span className="text-slate-200 font-semibold">${results.breakdown.fees.toLocaleString()}</span>
                       </div>
                     </div>
                   </div>
 
-                  <div>
-                    <p className="text-slate-400 mb-2">Your Net Cost (Annual)</p>
-                    <p className="text-4xl font-bold text-emerald-400">
-                      ${results.annualNetCost.toLocaleString()}
-                    </p>
-                    <div className="mt-6 space-y-3">
-                      <div>
-                        <p className="text-slate-400 mb-2">4-Year Total</p>
-                        <p className="text-2xl font-semibold text-white">
-                          ${results.fourYearCost.toLocaleString()}
-                        </p>
-                      </div>
-                      {results.savings > 0 && (
-                        <div className="pt-3 border-t border-slate-700">
-                          <p className="text-slate-400 mb-2">After College Savings</p>
-                          <p className="text-2xl font-semibold text-emerald-400">
-                            ${results.fourYearCostAfterSavings.toLocaleString()}
-                          </p>
-                          <p className="text-sm text-slate-500 mt-1">
-                            (Savings applied: ${results.savings.toLocaleString()})
+                  <div className="space-y-6">
+                    <div className="p-6 bg-gradient-to-br from-emerald-500/10 to-cyan-500/5 border border-emerald-500/20 rounded-xl">
+                      <p className="text-slate-300 mb-3 text-sm uppercase tracking-wide">Your Net Cost (Annual)</p>
+                      <p className="text-5xl font-bold text-emerald-400 mb-8">
+                        ${results.annualNetCost.toLocaleString()}
+                      </p>
+                      <div className="space-y-4">
+                        <div className="p-4 bg-slate-900/50 rounded-lg">
+                          <p className="text-slate-400 mb-2 text-sm">4-Year Total</p>
+                          <p className="text-3xl font-semibold text-white">
+                            ${results.fourYearCost.toLocaleString()}
                           </p>
                         </div>
-                      )}
+                        {results.savings > 0 && (
+                          <div className="p-4 bg-slate-900/50 rounded-lg border-t-2 border-emerald-500/30">
+                            <p className="text-slate-400 mb-2 text-sm">After College Savings</p>
+                            <p className="text-3xl font-semibold text-emerald-400 mb-2">
+                              ${results.fourYearCostAfterSavings.toLocaleString()}
+                            </p>
+                            <p className="text-sm text-slate-500">
+                              (Savings applied: ${results.savings.toLocaleString()})
+                            </p>
+                          </div>
+                        )}
+                      </div>
                     </div>
                   </div>
                 </div>
               </Card>
 
               {/* Health Score */}
-              <Card className="bg-slate-900/50 border-slate-800 p-8">
-                <h2 className="text-2xl font-bold text-white mb-6">Financial Health Score</h2>
-                <div className="flex items-center justify-between mb-4">
+              <Card className="bg-gradient-to-br from-slate-900/90 to-slate-900/50 backdrop-blur-sm border-slate-800/50 p-10 shadow-2xl hover:shadow-emerald-500/5 transition-shadow duration-500">
+                <h2 className="text-3xl font-bold text-white mb-8 flex items-center gap-3">
+                  <div className="w-10 h-10 bg-cyan-500/10 rounded-lg flex items-center justify-center">
+                    <Shield className="w-5 h-5 text-cyan-400" />
+                  </div>
+                  Financial Health Score
+                </h2>
+                <div className="flex items-center justify-between mb-6 flex-wrap gap-6">
                   {getHealthBadge(results.health.status)}
                   <div className="text-right">
-                    <p className="text-3xl font-bold text-white">{results.health.percentage}%</p>
-                    <p className="text-sm text-slate-400">of annual income</p>
+                    <p className="text-5xl font-bold text-white mb-2">{results.health.percentage}%</p>
+                    <p className="text-sm text-slate-400 uppercase tracking-wide">of annual income</p>
                   </div>
                 </div>
-                <p className="text-slate-300">{results.health.message}</p>
+                <p className="text-lg text-slate-300 p-4 bg-slate-800/30 rounded-lg">{results.health.message}</p>
               </Card>
 
               {/* Alternative Colleges */}
               {alternatives.length > 0 && (
-                <Card className="bg-slate-900/50 border-slate-800 p-8">
-                  <h2 className="text-2xl font-bold text-white mb-6">Financially Healthier Alternatives</h2>
-                  <p className="text-slate-400 mb-6">
+                <Card className="bg-gradient-to-br from-slate-900/90 to-slate-900/50 backdrop-blur-sm border-slate-800/50 p-10 shadow-2xl hover:shadow-emerald-500/5 transition-shadow duration-500">
+                  <h2 className="text-3xl font-bold text-white mb-4 flex items-center gap-3">
+                    <div className="w-10 h-10 bg-emerald-500/10 rounded-lg flex items-center justify-center">
+                      <TrendingDown className="w-5 h-5 text-emerald-400" />
+                    </div>
+                    Financially Healthier Alternatives
+                  </h2>
+                  <p className="text-slate-400 mb-8 text-lg">
                     These colleges have comparable academic profiles but lower costs:
                   </p>
                   <div className="space-y-4">
-                    {alternatives.map((alt) => (
-                      <div key={alt.name} className="bg-slate-800/50 border border-slate-700 rounded-lg p-6">
-                        <div className="flex justify-between items-start mb-2">
+                    {alternatives.map((alt, index) => (
+                      <div key={alt.name} className="bg-gradient-to-br from-slate-800/80 to-slate-800/40 border border-slate-700/50 rounded-xl p-8 hover:border-emerald-500/30 transition-all duration-300 hover:shadow-lg hover:shadow-emerald-500/10 hover:-translate-y-1">
+                        <div className="flex justify-between items-start mb-4 flex-wrap gap-4">
                           <div>
-                            <h3 className="text-xl font-semibold text-white">{alt.name}</h3>
+                            <h3 className="text-2xl font-semibold text-white mb-2">{alt.name}</h3>
                             <p className="text-sm text-slate-400">{alt.ranking} • {alt.acceptanceRate}% acceptance rate</p>
                           </div>
                           <div className="text-right">
-                            <p className="text-2xl font-bold text-emerald-400">${alt.cost.toLocaleString()}</p>
+                            <p className="text-3xl font-bold text-emerald-400">${alt.cost.toLocaleString()}</p>
                             <p className="text-sm text-slate-400">annual sticker price</p>
                           </div>
                         </div>
-                        <div className="mt-4 pt-4 border-t border-slate-700">
-                          <p className="text-emerald-400 font-semibold">
+                        <div className="mt-6 pt-6 border-t border-slate-700/50">
+                          <p className="text-emerald-400 font-semibold text-lg flex items-center gap-2">
+                            <CheckCircle className="w-5 h-5" />
                             Saves ${alt.savings.toLocaleString()} per year
                           </p>
                         </div>
@@ -324,8 +344,8 @@ const Calculator = () => {
               )}
 
               {alternatives.length === 0 && results.health.status !== "Healthy" && (
-                <Card className="bg-slate-900/50 border-slate-800 p-8">
-                  <p className="text-slate-400 text-center">
+                <Card className="bg-gradient-to-br from-slate-900/90 to-slate-900/50 backdrop-blur-sm border-slate-800/50 p-10 text-center shadow-2xl">
+                  <p className="text-slate-400 text-lg">
                     No financially healthier alternatives with comparable academics were found.
                   </p>
                 </Card>
