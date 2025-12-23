@@ -105,8 +105,12 @@ function App() {
           <Route path="/calculator" element={<CalculatorPage />} />
           <Route path="/scholarships" element={<Scholarships />} />
           <Route path="/about" element={<About />} />
+          <Route path="/terms" element={<Terms />} />
+          <Route path="/privacy" element={<Privacy />} />
+          <Route path="/contact" element={<Contact />} />
         </Routes>
         <Footer />
+        <Toaster />
       </BrowserRouter>
     </div>
   );
