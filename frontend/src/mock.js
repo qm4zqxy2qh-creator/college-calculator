@@ -190,6 +190,17 @@ export const findAlternatives = (selectedCollege, selectedMajor, healthStatus) =
   
   const alternatives = [];
   
+  // Helper function to get ranking tier group
+  const getRankingGroup = (ranking) => {
+    if (ranking === "Top 10") return 1;
+    if (ranking === "Top 20") return 2;
+    if (ranking === "Top 30") return 3;
+    if (ranking === "Top 40") return 4;
+    return 5;
+  };
+  
+  const selectedGroup = getRankingGroup(selected.r);
+  
   for (const [name, data] of Object.entries(mockColleges)) {
     if (name === selectedCollege) continue;
     
@@ -199,11 +210,12 @@ export const findAlternatives = (selectedCollege, selectedMajor, healthStatus) =
     // Must be cheaper
     if (collegeCost >= selectedCost) continue;
     
-    // Must be within ±10% acceptance rate
-    if (Math.abs(data.a - selected.a) > selected.a * 0.1) continue;
+    // Must be within ±10 percentage points of acceptance rate (not ±10% of the value)
+    if (Math.abs(data.a - selected.a) > 10) continue;
     
-    // Must be same ranking tier
-    if (data.r !== selected.r) continue;
+    // Must be in same or adjacent ranking tier
+    const altGroup = getRankingGroup(data.r);
+    if (Math.abs(altGroup - selectedGroup) > 1) continue;
     
     // Must offer selected major
     if (!data.majors.includes(selectedMajor)) continue;
@@ -217,7 +229,8 @@ export const findAlternatives = (selectedCollege, selectedMajor, healthStatus) =
     });
   }
   
-  return alternatives.slice(0, 3);
+  // Sort by savings (highest first) and return top 3
+  return alternatives.sort((a, b) => b.savings - a.savings).slice(0, 3);
 };
 
 // Match scholarships
