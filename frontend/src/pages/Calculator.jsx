@@ -106,7 +106,17 @@ const Calculator = () => {
           </div>
 
           {/* Header */}
-          <div className="text-center mb-16\">\n            <div className=\"w-20 h-20 bg-gradient-to-br from-emerald-500/20 to-cyan-500/10 rounded-2xl flex items-center justify-center mx-auto mb-6 shadow-lg shadow-emerald-500/10\">\n              <CalcIcon className=\"w-10 h-10 text-emerald-400\" />\n            </div>\n            <h1 className=\"text-6xl font-bold text-white mb-6 tracking-tight\">\n              College Cost Calculator\n            </h1>\n            <p className=\"text-xl text-slate-300 max-w-2xl mx-auto\">\n              Calculate your true net cost and discover if a college is financially sustainable\n            </p>\n          </div>
+          <div className="text-center mb-16">
+            <div className="w-20 h-20 bg-gradient-to-br from-emerald-500/20 to-cyan-500/10 rounded-2xl flex items-center justify-center mx-auto mb-6 shadow-lg shadow-emerald-500/10">
+              <CalcIcon className="w-10 h-10 text-emerald-400" />
+            </div>
+            <h1 className="text-6xl font-bold text-white mb-6 tracking-tight">
+              College Cost Calculator
+            </h1>
+            <p className="text-xl text-slate-300 max-w-2xl mx-auto">
+              Calculate your true net cost and discover if a college is financially sustainable
+            </p>
+          </div>
 
           {/* Calculator Form */}
           <Card className="bg-gradient-to-br from-slate-900/90 to-slate-900/50 backdrop-blur-sm border-slate-800/50 p-10 mb-10 shadow-2xl hover:shadow-emerald-500/5 transition-shadow duration-500">
