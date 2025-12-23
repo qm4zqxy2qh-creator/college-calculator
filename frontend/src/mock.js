@@ -155,16 +155,52 @@ export const mockColleges = {
 };
 
 export const mockScholarships = [
-  {name: "Gates Scholarship", g: 3.3, s: 1300, d: "urm", m: "any", a: 20000, u: "https://www.thegatesscholarship.org", maxIncome: 75000},
-  {name: "QuestBridge National Match", g: 3.5, s: 1350, d: "low", m: "any", a: 20000, u: "https://www.questbridge.org", maxIncome: 65000},
-  {name: "Jack Kent Cooke Foundation", g: 3.5, s: 1300, d: "any", m: "any", a: 30000, u: "https://www.jkcf.org", maxIncome: 95000},
-  {name: "Horatio Alger National", g: 2.0, s: 1000, d: "low", m: "any", a: 10000, u: "https://scholars.horatioalger.org", maxIncome: 60000},
-  {name: "Coca-Cola Scholars Program", g: 3.0, s: 1200, d: "any", m: "any", a: 20000, u: "https://www.coca-colascholarsfoundation.org"},
-  {name: "Ron Brown Scholar Program", g: 3.0, s: 1200, d: "urm", m: "any", a: 30000, u: "https://ronbrown.org", maxIncome: 80000},
-  {name: "Dell Scholars", g: 2.4, s: 1050, d: "low", m: "any", a: 20000, u: "https://www.dellscholars.org", maxIncome: 65000},
-  {name: "Elks Most Valuable Student", g: 3.0, s: 1200, d: "any", m: "any", a: 12000, u: "https://www.elks.org/scholars"},
-  {name: "Burger King Scholars", g: 2.5, s: 1000, d: "any", m: "any", a: 5000, u: "https://www.bk-scholars.com"},
-  {name: "UNCF Scholarships", g: 2.5, s: 1000, d: "urm", m: "any", a: 15000, u: "https://www.uncf.org", maxIncome: 70000}
+  {name: "Gates Scholarship", g: 3.3, sat: 1200, d: "urm", m: "any", state: "any", a: 20000, u: "https://www.thegatesscholarship.org", maxIncome: 75000},
+  {name: "QuestBridge National Match", g: 3.5, sat: 1300, d: "low", m: "any", state: "any", a: 20000, u: "https://www.questbridge.org", maxIncome: 65000},
+  {name: "Jack Kent Cooke Foundation", g: 3.5, sat: 1350, d: "any", m: "any", state: "any", a: 30000, u: "https://www.jkcf.org", maxIncome: 95000},
+  {name: "Horatio Alger National", g: 2.0, sat: 900, d: "low", m: "any", state: "any", a: 10000, u: "https://scholars.horatioalger.org", maxIncome: 60000},
+  {name: "Coca-Cola Scholars Program", g: 3.0, sat: 1200, d: "any", m: "any", state: "any", a: 20000, u: "https://www.coca-colascholarsfoundation.org"},
+  {name: "Ron Brown Scholar Program", g: 3.0, sat: 1250, d: "urm", m: "any", state: "any", a: 30000, u: "https://ronbrown.org", maxIncome: 80000},
+  {name: "Dell Scholars", g: 2.4, sat: 1000, d: "low", m: "any", state: "any", a: 20000, u: "https://www.dellscholars.org", maxIncome: 65000},
+  {name: "Elks Most Valuable Student", g: 3.0, sat: 1150, d: "any", m: "any", state: "any", a: 12000, u: "https://www.elks.org/scholars"},
+  {name: "Burger King Scholars", g: 2.5, sat: 950, d: "any", m: "any", state: "any", a: 5000, u: "https://www.bk-scholars.com"},
+  {name: "UNCF Scholarships", g: 2.5, sat: 1000, d: "urm", m: "any", state: "any", a: 15000, u: "https://www.uncf.org", maxIncome: 70000},
+  
+  // California State Scholarships
+  {name: "Cal Grant A", g: 3.0, sat: 1100, d: "any", m: "any", state: "California", a: 12000, u: "https://www.csac.ca.gov/cal-grants", maxIncome: 85000},
+  {name: "Cal Grant B", g: 2.0, sat: 900, d: "low", m: "any", state: "California", a: 8000, u: "https://www.csac.ca.gov/cal-grants", maxIncome: 50000},
+  {name: "California Dream Act", g: 2.5, sat: 950, d: "any", m: "any", state: "California", a: 10000, u: "https://dream.csac.ca.gov", maxIncome: 60000},
+  
+  // Texas State Scholarships
+  {name: "Texas TEXAS Grant", g: 2.5, sat: 1000, d: "any", m: "any", state: "Texas", a: 9000, u: "https://www.texascollegebridge.org", maxIncome: 65000},
+  {name: "Texas Top 10% Scholarship", g: 3.5, sat: 1200, d: "any", m: "any", state: "Texas", a: 15000, u: "https://www.thecb.state.tx.us"},
+  {name: "Texas Armed Services Scholarship", g: 2.8, sat: 1050, d: "any", m: "any", state: "Texas", a: 7000, u: "https://www.tvc.texas.gov"},
+  
+  // Florida State Scholarships
+  {name: "Florida Bright Futures", g: 3.5, sat: 1290, d: "any", m: "any", state: "Florida", a: 12000, u: "https://www.floridastudentfinancialaidsg.org"},
+  {name: "Florida Academic Scholars", g: 3.0, sat: 1170, d: "any", m: "any", state: "Florida", a: 8000, u: "https://www.floridastudentfinancialaidsg.org"},
+  {name: "Florida Gold Seal Vocational", g: 2.5, sat: 950, d: "any", m: "any", state: "Florida", a: 5000, u: "https://www.floridastudentfinancialaidsg.org"},
+  
+  // New York State Scholarships
+  {name: "NY Excelsior Scholarship", g: 2.5, sat: 1000, d: "any", m: "any", state: "New York", a: 18000, u: "https://www.hesc.ny.gov/excelsior", maxIncome: 125000},
+  {name: "NY TAP Grant", g: 2.0, sat: 900, d: "any", m: "any", state: "New York", a: 5000, u: "https://www.hesc.ny.gov/tap", maxIncome: 80000},
+  {name: "NY STEM Incentive Program", g: 3.0, sat: 1200, d: "any", m: "Engineering", state: "New York", a: 10000, u: "https://www.hesc.ny.gov/stem"},
+  
+  // Illinois State Scholarships
+  {name: "Illinois MAP Grant", g: 2.5, sat: 950, d: "any", m: "any", state: "Illinois", a: 6000, u: "https://www.isac.org/map", maxIncome: 70000},
+  {name: "Illinois AIM HIGH Grant", g: 3.0, sat: 1100, d: "any", m: "any", state: "Illinois", a: 5000, u: "https://www.isac.org/aimhigh"},
+  
+  // Georgia State Scholarships
+  {name: "Georgia HOPE Scholarship", g: 3.0, sat: 1200, d: "any", m: "any", state: "Georgia", a: 9000, u: "https://gsfc.georgia.gov/hope"},
+  {name: "Georgia Zell Miller Scholarship", g: 3.7, sat: 1400, d: "any", m: "any", state: "Georgia", a: 14000, u: "https://gsfc.georgia.gov/zell-miller"},
+  
+  // Virginia State Scholarships
+  {name: "Virginia Tuition Assistance Grant", g: 2.0, sat: 900, d: "any", m: "any", state: "Virginia", a: 4000, u: "https://www.schev.edu/tag"},
+  {name: "Virginia Commonwealth Award", g: 2.5, sat: 1000, d: "any", m: "any", state: "Virginia", a: 7000, u: "https://www.schev.edu/cw", maxIncome: 75000},
+  
+  // North Carolina State Scholarships
+  {name: "NC Education Lottery Scholarship", g: 2.5, sat: 1000, d: "any", m: "any", state: "North Carolina", a: 5500, u: "https://www.cfnc.org/els", maxIncome: 80000},
+  {name: "NC Need-Based Scholarship", g: 2.0, sat: 900, d: "low", m: "any", state: "North Carolina", a: 8000, u: "https://www.cfnc.org/nbs", maxIncome: 60000}
 ];
 
 // Calculate net cost
