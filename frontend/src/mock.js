@@ -306,7 +306,7 @@ export const findAlternatives = (selectedCollege, selectedMajor, healthStatus) =
 };
 
 // Match scholarships
-export const matchScholarships = (gpa, satScore, major, state, income, demographic) => {
+export const matchScholarships = (gpa, satScore, state, income) => {
   const matches = mockScholarships.filter(scholarship => {
     // Check GPA
     if (gpa < scholarship.g) return false;
@@ -316,12 +316,6 @@ export const matchScholarships = (gpa, satScore, major, state, income, demograph
     
     // Check income
     if (scholarship.maxIncome && income > scholarship.maxIncome) return false;
-    
-    // Check demographic
-    if (scholarship.d !== "any" && scholarship.d !== demographic) return false;
-    
-    // Check major
-    if (scholarship.m !== "any" && scholarship.m !== major) return false;
     
     // Check state - scholarship must be either "any" state or match the user's state
     if (scholarship.state !== "any" && scholarship.state !== state) return false;
