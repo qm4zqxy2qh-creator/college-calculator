@@ -155,52 +155,145 @@ export const mockColleges = {
 };
 
 export const mockScholarships = [
-  {name: "Gates Scholarship", g: 3.3, sat: 1200, d: "urm", m: "any", state: "any", a: 20000, u: "https://www.thegatesscholarship.org", maxIncome: 75000},
-  {name: "QuestBridge National Match", g: 3.5, sat: 1300, d: "low", m: "any", state: "any", a: 20000, u: "https://www.questbridge.org", maxIncome: 65000},
-  {name: "Jack Kent Cooke Foundation", g: 3.5, sat: 1350, d: "any", m: "any", state: "any", a: 30000, u: "https://www.jkcf.org", maxIncome: 95000},
-  {name: "Horatio Alger National", g: 2.0, sat: 900, d: "low", m: "any", state: "any", a: 10000, u: "https://scholars.horatioalger.org", maxIncome: 60000},
-  {name: "Coca-Cola Scholars Program", g: 3.0, sat: 1200, d: "any", m: "any", state: "any", a: 20000, u: "https://www.coca-colascholarsfoundation.org"},
-  {name: "Ron Brown Scholar Program", g: 3.0, sat: 1250, d: "urm", m: "any", state: "any", a: 30000, u: "https://ronbrown.org", maxIncome: 80000},
-  {name: "Dell Scholars", g: 2.4, sat: 1000, d: "low", m: "any", state: "any", a: 20000, u: "https://www.dellscholars.org", maxIncome: 65000},
-  {name: "Elks Most Valuable Student", g: 3.0, sat: 1150, d: "any", m: "any", state: "any", a: 12000, u: "https://www.elks.org/scholars"},
-  {name: "Burger King Scholars", g: 2.5, sat: 950, d: "any", m: "any", state: "any", a: 5000, u: "https://www.bk-scholars.com"},
-  {name: "UNCF Scholarships", g: 2.5, sat: 1000, d: "urm", m: "any", state: "any", a: 15000, u: "https://www.uncf.org", maxIncome: 70000},
+  // National Scholarships
+  {name: "Gates Scholarship", g: 3.3, sat: 1200, state: "any", a: 20000, u: "https://www.thegatesscholarship.org", maxIncome: 75000},
+  {name: "QuestBridge National Match", g: 3.5, sat: 1300, state: "any", a: 20000, u: "https://www.questbridge.org", maxIncome: 65000},
+  {name: "Jack Kent Cooke Foundation", g: 3.5, sat: 1350, state: "any", a: 30000, u: "https://www.jkcf.org", maxIncome: 95000},
+  {name: "Horatio Alger National", g: 2.0, sat: 900, state: "any", a: 10000, u: "https://scholars.horatioalger.org", maxIncome: 60000},
+  {name: "Coca-Cola Scholars Program", g: 3.0, sat: 1200, state: "any", a: 20000, u: "https://www.coca-colascholarsfoundation.org"},
+  {name: "Ron Brown Scholar Program", g: 3.0, sat: 1250, state: "any", a: 30000, u: "https://ronbrown.org", maxIncome: 80000},
+  {name: "Dell Scholars", g: 2.4, sat: 1000, state: "any", a: 20000, u: "https://www.dellscholars.org", maxIncome: 65000},
+  {name: "Elks Most Valuable Student", g: 3.0, sat: 1150, state: "any", a: 12000, u: "https://www.elks.org/scholars"},
+  {name: "Burger King Scholars", g: 2.5, sat: 950, state: "any", a: 5000, u: "https://www.bk-scholars.com"},
+  {name: "UNCF Scholarships", g: 2.5, sat: 1000, state: "any", a: 15000, u: "https://www.uncf.org", maxIncome: 70000},
+  {name: "AXA Achievement Scholarship", g: 3.0, sat: 1100, state: "any", a: 10000, u: "https://www.axa-achievement.com"},
+  {name: "Foot Locker Scholar Athletes", g: 3.0, sat: 1150, state: "any", a: 20000, u: "https://www.footlockerscholarathletes.com"},
+  {name: "Best Buy Scholarship", g: 2.5, sat: 1000, state: "any", a: 12000, u: "https://www.bestbuy.com/scholarships", maxIncome: 80000},
+  {name: "Carson Scholars Fund", g: 3.75, sat: 1350, state: "any", a: 5000, u: "https://carsonscholars.org"},
+  {name: "Davidson Fellows Scholarship", g: 3.5, sat: 1400, state: "any", a: 50000, u: "https://www.davidsongifted.org/fellows-scholarship"},
+  {name: "Sallie Mae Fund Scholarship", g: 2.5, sat: 950, state: "any", a: 10000, u: "https://www.thesalliemaefund.org", maxIncome: 75000},
+  {name: "Sam Walton Community Scholarship", g: 2.5, sat: 1000, state: "any", a: 3000, u: "https://walmart.org/scholarships"},
+  {name: "Scholarships.com National Scholarship", g: 2.0, sat: 900, state: "any", a: 5000, u: "https://www.scholarships.com"},
+  {name: "Nordstrom Scholarship", g: 2.7, sat: 1050, state: "any", a: 10000, u: "https://nordstromcares.com/scholarships"},
+  {name: "Prudential Spirit of Community Awards", g: 3.0, sat: 1100, state: "any", a: 5000, u: "https://spirit.prudential.com"},
   
-  // California State Scholarships
-  {name: "Cal Grant A", g: 3.0, sat: 1100, d: "any", m: "any", state: "California", a: 12000, u: "https://www.csac.ca.gov/cal-grants", maxIncome: 85000},
-  {name: "Cal Grant B", g: 2.0, sat: 900, d: "low", m: "any", state: "California", a: 8000, u: "https://www.csac.ca.gov/cal-grants", maxIncome: 50000},
-  {name: "California Dream Act", g: 2.5, sat: 950, d: "any", m: "any", state: "California", a: 10000, u: "https://dream.csac.ca.gov", maxIncome: 60000},
+  // California Scholarships
+  {name: "Cal Grant A", g: 3.0, sat: 1100, state: "California", a: 12000, u: "https://www.csac.ca.gov/cal-grants", maxIncome: 85000},
+  {name: "Cal Grant B", g: 2.0, sat: 900, state: "California", a: 8000, u: "https://www.csac.ca.gov/cal-grants", maxIncome: 50000},
+  {name: "Cal Grant C", g: 2.0, sat: 850, state: "California", a: 4000, u: "https://www.csac.ca.gov/cal-grants", maxIncome: 60000},
+  {name: "California Dream Act", g: 2.5, sat: 950, state: "California", a: 10000, u: "https://dream.csac.ca.gov", maxIncome: 60000},
+  {name: "California Chafee Grant", g: 2.0, sat: 850, state: "California", a: 5000, u: "https://www.csac.ca.gov/chafee"},
+  {name: "Golden State Seal Merit", g: 3.8, sat: 1450, state: "California", a: 15000, u: "https://www.cde.ca.gov/ta/sr/gss"},
   
-  // Texas State Scholarships
-  {name: "Texas TEXAS Grant", g: 2.5, sat: 1000, d: "any", m: "any", state: "Texas", a: 9000, u: "https://www.texascollegebridge.org", maxIncome: 65000},
-  {name: "Texas Top 10% Scholarship", g: 3.5, sat: 1200, d: "any", m: "any", state: "Texas", a: 15000, u: "https://www.thecb.state.tx.us"},
-  {name: "Texas Armed Services Scholarship", g: 2.8, sat: 1050, d: "any", m: "any", state: "Texas", a: 7000, u: "https://www.tvc.texas.gov"},
+  // Texas Scholarships
+  {name: "Texas TEXAS Grant", g: 2.5, sat: 1000, state: "Texas", a: 9000, u: "https://www.texascollegebridge.org", maxIncome: 65000},
+  {name: "Texas Top 10% Scholarship", g: 3.5, sat: 1200, state: "Texas", a: 15000, u: "https://www.thecb.state.tx.us"},
+  {name: "Texas Armed Services Scholarship", g: 2.8, sat: 1050, state: "Texas", a: 7000, u: "https://www.tvc.texas.gov"},
+  {name: "Texas Educational Opportunity Grant", g: 2.5, sat: 950, state: "Texas", a: 6000, u: "https://www.thecb.state.tx.us/teog", maxIncome: 70000},
+  {name: "Toward Excellence Scholarship", g: 3.0, sat: 1100, state: "Texas", a: 8000, u: "https://www.thecb.state.tx.us"},
+  {name: "Texas Public Educational Grant", g: 2.0, sat: 900, state: "Texas", a: 5000, u: "https://www.thecb.state.tx.us", maxIncome: 55000},
   
-  // Florida State Scholarships
-  {name: "Florida Bright Futures", g: 3.5, sat: 1290, d: "any", m: "any", state: "Florida", a: 12000, u: "https://www.floridastudentfinancialaidsg.org"},
-  {name: "Florida Academic Scholars", g: 3.0, sat: 1170, d: "any", m: "any", state: "Florida", a: 8000, u: "https://www.floridastudentfinancialaidsg.org"},
-  {name: "Florida Gold Seal Vocational", g: 2.5, sat: 950, d: "any", m: "any", state: "Florida", a: 5000, u: "https://www.floridastudentfinancialaidsg.org"},
+  // Florida Scholarships
+  {name: "Florida Bright Futures - FAS", g: 3.5, sat: 1290, state: "Florida", a: 12000, u: "https://www.floridastudentfinancialaidsg.org"},
+  {name: "Florida Bright Futures - FMS", g: 3.0, sat: 1170, state: "Florida", a: 8000, u: "https://www.floridastudentfinancialaidsg.org"},
+  {name: "Florida Gold Seal Vocational", g: 2.5, sat: 950, state: "Florida", a: 5000, u: "https://www.floridastudentfinancialaidsg.org"},
+  {name: "Florida Student Assistance Grant", g: 2.0, sat: 900, state: "Florida", a: 4000, u: "https://www.floridastudentfinancialaidsg.org", maxIncome: 60000},
+  {name: "Florida First Generation", g: 2.5, sat: 1000, state: "Florida", a: 6000, u: "https://www.floridastudentfinancialaidsg.org", maxIncome: 70000},
   
-  // New York State Scholarships
-  {name: "NY Excelsior Scholarship", g: 2.5, sat: 1000, d: "any", m: "any", state: "New York", a: 18000, u: "https://www.hesc.ny.gov/excelsior", maxIncome: 125000},
-  {name: "NY TAP Grant", g: 2.0, sat: 900, d: "any", m: "any", state: "New York", a: 5000, u: "https://www.hesc.ny.gov/tap", maxIncome: 80000},
-  {name: "NY STEM Incentive Program", g: 3.0, sat: 1200, d: "any", m: "Engineering", state: "New York", a: 10000, u: "https://www.hesc.ny.gov/stem"},
+  // New York Scholarships
+  {name: "NY Excelsior Scholarship", g: 2.5, sat: 1000, state: "New York", a: 18000, u: "https://www.hesc.ny.gov/excelsior", maxIncome: 125000},
+  {name: "NY TAP Grant", g: 2.0, sat: 900, state: "New York", a: 5000, u: "https://www.hesc.ny.gov/tap", maxIncome: 80000},
+  {name: "NY STEM Incentive Program", g: 3.0, sat: 1200, state: "New York", a: 10000, u: "https://www.hesc.ny.gov/stem"},
+  {name: "NY Dream Act", g: 2.0, sat: 900, state: "New York", a: 8000, u: "https://www.hesc.ny.gov/dream", maxIncome: 75000},
+  {name: "NY Part-Time TAP", g: 2.0, sat: 850, state: "New York", a: 3000, u: "https://www.hesc.ny.gov/pttap", maxIncome: 70000},
   
-  // Illinois State Scholarships
-  {name: "Illinois MAP Grant", g: 2.5, sat: 950, d: "any", m: "any", state: "Illinois", a: 6000, u: "https://www.isac.org/map", maxIncome: 70000},
-  {name: "Illinois AIM HIGH Grant", g: 3.0, sat: 1100, d: "any", m: "any", state: "Illinois", a: 5000, u: "https://www.isac.org/aimhigh"},
+  // Illinois Scholarships
+  {name: "Illinois MAP Grant", g: 2.5, sat: 950, state: "Illinois", a: 6000, u: "https://www.isac.org/map", maxIncome: 70000},
+  {name: "Illinois AIM HIGH Grant", g: 3.0, sat: 1100, state: "Illinois", a: 5000, u: "https://www.isac.org/aimhigh"},
+  {name: "Illinois Veteran Grant", g: 2.0, sat: 850, state: "Illinois", a: 7000, u: "https://www.isac.org/veterans"},
+  {name: "Illinois National Guard Grant", g: 2.0, sat: 900, state: "Illinois", a: 8000, u: "https://www.isac.org/ing"},
   
-  // Georgia State Scholarships
-  {name: "Georgia HOPE Scholarship", g: 3.0, sat: 1200, d: "any", m: "any", state: "Georgia", a: 9000, u: "https://gsfc.georgia.gov/hope"},
-  {name: "Georgia Zell Miller Scholarship", g: 3.7, sat: 1400, d: "any", m: "any", state: "Georgia", a: 14000, u: "https://gsfc.georgia.gov/zell-miller"},
+  // Georgia Scholarships
+  {name: "Georgia HOPE Scholarship", g: 3.0, sat: 1200, state: "Georgia", a: 9000, u: "https://gsfc.georgia.gov/hope"},
+  {name: "Georgia Zell Miller Scholarship", g: 3.7, sat: 1400, state: "Georgia", a: 14000, u: "https://gsfc.georgia.gov/zell-miller"},
+  {name: "Georgia HOPE Grant", g: 2.0, sat: 900, state: "Georgia", a: 5000, u: "https://gsfc.georgia.gov/hope-grant"},
+  {name: "Georgia Public Safety Memorial", g: 2.5, sat: 950, state: "Georgia", a: 7000, u: "https://gsfc.georgia.gov/psm"},
   
-  // Virginia State Scholarships
-  {name: "Virginia Tuition Assistance Grant", g: 2.0, sat: 900, d: "any", m: "any", state: "Virginia", a: 4000, u: "https://www.schev.edu/tag"},
-  {name: "Virginia Commonwealth Award", g: 2.5, sat: 1000, d: "any", m: "any", state: "Virginia", a: 7000, u: "https://www.schev.edu/cw", maxIncome: 75000},
+  // Virginia Scholarships
+  {name: "Virginia Tuition Assistance Grant", g: 2.0, sat: 900, state: "Virginia", a: 4000, u: "https://www.schev.edu/tag"},
+  {name: "Virginia Commonwealth Award", g: 2.5, sat: 1000, state: "Virginia", a: 7000, u: "https://www.schev.edu/cw", maxIncome: 75000},
+  {name: "Virginia Guaranteed Assistance", g: 2.5, sat: 950, state: "Virginia", a: 6000, u: "https://www.schev.edu/vgap", maxIncome: 65000},
+  {name: "Virginia Military Survivors", g: 2.0, sat: 850, state: "Virginia", a: 8000, u: "https://www.dvs.virginia.gov/vms"},
   
-  // North Carolina State Scholarships
-  {name: "NC Education Lottery Scholarship", g: 2.5, sat: 1000, d: "any", m: "any", state: "North Carolina", a: 5500, u: "https://www.cfnc.org/els", maxIncome: 80000},
-  {name: "NC Need-Based Scholarship", g: 2.0, sat: 900, d: "low", m: "any", state: "North Carolina", a: 8000, u: "https://www.cfnc.org/nbs", maxIncome: 60000}
+  // North Carolina Scholarships
+  {name: "NC Education Lottery Scholarship", g: 2.5, sat: 1000, state: "North Carolina", a: 5500, u: "https://www.cfnc.org/els", maxIncome: 80000},
+  {name: "NC Need-Based Scholarship", g: 2.0, sat: 900, state: "North Carolina", a: 8000, u: "https://www.cfnc.org/nbs", maxIncome: 60000},
+  {name: "NC Community College Grant", g: 2.0, sat: 850, state: "North Carolina", a: 4000, u: "https://www.cfnc.org/ccg", maxIncome: 55000},
+  {name: "NC Legislative Tuition Grant", g: 2.5, sat: 950, state: "North Carolina", a: 6000, u: "https://www.cfnc.org/ltg"},
+  
+  // Pennsylvania Scholarships
+  {name: "PA State Grant", g: 2.0, sat: 900, state: "Pennsylvania", a: 5000, u: "https://www.pheaa.org/grants", maxIncome: 75000},
+  {name: "PA Chafee Grant", g: 2.0, sat: 850, state: "Pennsylvania", a: 6000, u: "https://www.pheaa.org/chafee"},
+  {name: "PA Targeted Industry Program", g: 2.5, sat: 1000, state: "Pennsylvania", a: 8000, u: "https://www.pheaa.org/tip"},
+  {name: "PA Ready to Succeed", g: 2.5, sat: 950, state: "Pennsylvania", a: 4500, u: "https://www.pheaa.org/rts", maxIncome: 70000},
+  
+  // Ohio Scholarships
+  {name: "Ohio College Opportunity Grant", g: 2.0, sat: 900, state: "Ohio", a: 5000, u: "https://www.ohiohighered.org/ocog", maxIncome: 65000},
+  {name: "Ohio Safety Officers Scholarship", g: 2.5, sat: 950, state: "Ohio", a: 7500, u: "https://www.ohiohighered.org/safety"},
+  {name: "Ohio War Orphans Scholarship", g: 2.0, sat: 850, state: "Ohio", a: 6000, u: "https://www.ohiohighered.org/war-orphans"},
+  {name: "Ohio National Guard Scholarship", g: 2.0, sat: 900, state: "Ohio", a: 8000, u: "https://www.ohiohighered.org/ng"},
+  
+  // Michigan Scholarships
+  {name: "Michigan Competitive Scholarship", g: 2.5, sat: 1200, state: "Michigan", a: 5000, u: "https://www.michigan.gov/mistudentaid/mcs"},
+  {name: "Michigan Tuition Grant", g: 2.0, sat: 900, state: "Michigan", a: 6000, u: "https://www.michigan.gov/mistudentaid/mtg", maxIncome: 70000},
+  {name: "Michigan Educational Trust", g: 2.5, sat: 1000, state: "Michigan", a: 4500, u: "https://www.michigan.gov/mistudentaid/met"},
+  {name: "Michigan Foster Care Tuition", g: 2.0, sat: 850, state: "Michigan", a: 7000, u: "https://www.michigan.gov/mistudentaid/fc"},
+  
+  // Washington Scholarships
+  {name: "Washington College Bound", g: 2.0, sat: 900, state: "Washington", a: 8000, u: "https://www.wsac.wa.gov/college-bound", maxIncome: 65000},
+  {name: "Washington State Need Grant", g: 2.0, sat: 850, state: "Washington", a: 6000, u: "https://www.wsac.wa.gov/sng", maxIncome: 60000},
+  {name: "Washington Opportunity Scholarship", g: 3.0, sat: 1150, state: "Washington", a: 10000, u: "https://www.waopportunityscholarship.org"},
+  {name: "Washington Passport to College", g: 2.0, sat: 900, state: "Washington", a: 5000, u: "https://www.wsac.wa.gov/passport"},
+  
+  // Arizona Scholarships
+  {name: "Arizona Community College Scholarship", g: 2.5, sat: 950, state: "Arizona", a: 4000, u: "https://www.azed.gov/scholarships"},
+  {name: "Arizona Leveraging Grant", g: 2.0, sat: 900, state: "Arizona", a: 3500, u: "https://www.azed.gov/leveraging", maxIncome: 70000},
+  {name: "Arizona Private School Tuition", g: 2.5, sat: 1000, state: "Arizona", a: 5500, u: "https://www.azed.gov/pst"},
+  
+  // Massachusetts Scholarships
+  {name: "Massachusetts MASSGrant", g: 2.5, sat: 1000, state: "Massachusetts", a: 5000, u: "https://www.mass.edu/osfa/massgrant", maxIncome: 75000},
+  {name: "Massachusetts Gilbert Grant", g: 2.0, sat: 900, state: "Massachusetts", a: 4000, u: "https://www.mass.edu/osfa/gilbert", maxIncome: 60000},
+  {name: "Massachusetts Foster Child Grant", g: 2.0, sat: 850, state: "Massachusetts", a: 6000, u: "https://www.mass.edu/osfa/fcg"},
+  
+  // Wisconsin Scholarships
+  {name: "Wisconsin Grant", g: 2.0, sat: 900, state: "Wisconsin", a: 4500, u: "https://www.heab.state.wi.us/programs", maxIncome: 70000},
+  {name: "Wisconsin Talent Incentive", g: 2.0, sat: 850, state: "Wisconsin", a: 6000, u: "https://www.heab.state.wi.us/tip", maxIncome: 55000},
+  {name: "Wisconsin Higher Education Grant", g: 2.0, sat: 900, state: "Wisconsin", a: 5000, u: "https://www.heab.state.wi.us/wheg", maxIncome: 65000},
+  
+  // Minnesota Scholarships
+  {name: "Minnesota State Grant", g: 2.0, sat: 900, state: "Minnesota", a: 7000, u: "https://www.ohe.state.mn.us/sg", maxIncome: 75000},
+  {name: "Minnesota Child Care Grant", g: 2.0, sat: 850, state: "Minnesota", a: 4000, u: "https://www.ohe.state.mn.us/ccg", maxIncome: 60000},
+  {name: "Minnesota Dream Act", g: 2.5, sat: 950, state: "Minnesota", a: 5500, u: "https://www.ohe.state.mn.us/dream", maxIncome: 70000},
+  
+  // Colorado Scholarships
+  {name: "Colorado Opportunity Fund", g: 2.0, sat: 900, state: "Colorado", a: 3500, u: "https://cof.college-assist.org"},
+  {name: "Colorado First Generation", g: 2.5, sat: 1000, state: "Colorado", a: 5000, u: "https://highered.colorado.gov/fg", maxIncome: 75000},
+  {name: "Colorado Dependents Tuition", g: 2.0, sat: 850, state: "Colorado", a: 6000, u: "https://highered.colorado.gov/dt"},
+  
+  // Oregon Scholarships
+  {name: "Oregon Opportunity Grant", g: 2.0, sat: 900, state: "Oregon", a: 5000, u: "https://oregonstudentaid.gov/oog", maxIncome: 70000},
+  {name: "Oregon Promise Grant", g: 2.5, sat: 950, state: "Oregon", a: 4000, u: "https://oregonstudentaid.gov/promise"},
+  {name: "Oregon Chafee Grant", g: 2.0, sat: 850, state: "Oregon", a: 6000, u: "https://oregonstudentaid.gov/chafee"},
+  
+  // Tennessee Scholarships
+  {name: "Tennessee Hope Scholarship", g: 3.0, sat: 1200, state: "Tennessee", a: 6000, u: "https://www.tn.gov/collegepays/hope"},
+  {name: "Tennessee Promise", g: 2.0, sat: 900, state: "Tennessee", a: 5000, u: "https://www.tn.gov/collegepays/promise"},
+  {name: "Tennessee Reconnect", g: 2.0, sat: 850, state: "Tennessee", a: 4500, u: "https://www.tn.gov/collegepays/reconnect"},
+  
+  // Maryland Scholarships
+  {name: "Maryland Guaranteed Access Grant", g: 2.5, sat: 1000, state: "Maryland", a: 7000, u: "https://mhec.maryland.gov/gag", maxIncome: 65000},
+  {name: "Maryland Educational Promise", g: 2.0, sat: 900, state: "Maryland", a: 5000, u: "https://mhec.maryland.gov/promise", maxIncome: 60000},
+  {name: "Maryland Part-Time Grant", g: 2.0, sat: 850, state: "Maryland", a: 3000, u: "https://mhec.maryland.gov/ptg", maxIncome: 70000}
 ];
 
 // Calculate net cost
