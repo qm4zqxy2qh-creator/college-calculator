@@ -132,18 +132,21 @@ export const mockScholarships = [
 ];
 
 // Calculate net cost
-export const calculateNetCost = (college, scholarships, grants, loans) => {
+export const calculateNetCost = (college, scholarships, grants, loans, savings = 0) => {
   const collegeData = mockColleges[college];
   if (!collegeData) return null;
   
   const stickerPrice = collegeData.t + collegeData.h + collegeData.m + collegeData.f;
   const annualNetCost = stickerPrice - scholarships - grants;
   const fourYearCost = annualNetCost * 4;
+  const fourYearCostAfterSavings = Math.max(0, fourYearCost - savings);
   
   return {
     stickerPrice,
     annualNetCost,
     fourYearCost,
+    fourYearCostAfterSavings,
+    savings,
     breakdown: {
       tuition: collegeData.t,
       housing: collegeData.h,
