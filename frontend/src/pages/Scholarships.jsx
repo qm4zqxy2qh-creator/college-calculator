@@ -35,28 +35,34 @@ const Scholarships = () => {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-slate-950 via-slate-900 to-slate-950 py-12">
-      <div className="container mx-auto px-6">
-        <div className="max-w-5xl mx-auto">
+    <div className="min-h-screen bg-slate-950 relative overflow-hidden">
+      {/* Animated background */}
+      <div className="absolute inset-0 overflow-hidden pointer-events-none">
+        <div className="absolute top-1/4 left-1/3 w-96 h-96 bg-emerald-500/5 rounded-full blur-3xl animate-pulse"></div>
+        <div className="absolute bottom-1/4 right-1/3 w-96 h-96 bg-cyan-500/5 rounded-full blur-3xl animate-pulse" style={{animationDelay: '2s'}}></div>
+      </div>
+
+      <div className="container mx-auto px-6 py-16 relative z-10">
+        <div className="max-w-6xl mx-auto">
           {/* Header */}
-          <div className="text-center mb-12">
-            <div className="w-16 h-16 bg-emerald-500/10 rounded-xl flex items-center justify-center mx-auto mb-6">
-              <Award className="w-8 h-8 text-emerald-400" />
+          <div className="text-center mb-16">
+            <div className="w-20 h-20 bg-gradient-to-br from-emerald-500/20 to-cyan-500/10 rounded-2xl flex items-center justify-center mx-auto mb-6 shadow-lg shadow-emerald-500/10">
+              <Award className="w-10 h-10 text-emerald-400" />
             </div>
-            <h1 className="text-5xl font-bold text-white mb-4">
+            <h1 className="text-6xl font-bold text-white mb-6 tracking-tight">
               Scholarship Matcher
             </h1>
-            <p className="text-xl text-slate-300">
+            <p className="text-xl text-slate-300 max-w-2xl mx-auto">
               Find real, verified scholarships that match your profile
             </p>
           </div>
 
           {/* Search Form */}
-          <Card className="bg-slate-900/50 border-slate-800 p-8 mb-8">
-            <form onSubmit={handleSearch} className="space-y-6">
-              <div className="grid md:grid-cols-2 gap-6">
-                <div className="space-y-2">
-                  <Label htmlFor="gpa" className="text-slate-300">GPA (4.0 scale)</Label>
+          <Card className="bg-gradient-to-br from-slate-900/90 to-slate-900/50 backdrop-blur-sm border-slate-800/50 p-10 mb-10 shadow-2xl hover:shadow-emerald-500/5 transition-shadow duration-500">
+            <form onSubmit={handleSearch} className="space-y-8">
+              <div className="grid md:grid-cols-3 gap-8">
+                <div className="space-y-3">
+                  <Label htmlFor="gpa" className="text-slate-200 text-base font-medium">GPA (4.0 scale)</Label>
                   <Input
                     id="gpa"
                     type="number"
@@ -66,30 +72,65 @@ const Scholarships = () => {
                     placeholder="3.5"
                     value={formData.gpa}
                     onChange={(e) => setFormData({...formData, gpa: e.target.value})}
-                    className="bg-slate-800 border-slate-700 text-white"
+                    className="bg-slate-800/80 border-slate-700 text-white h-12 hover:border-emerald-500/50 transition-colors"
                     required
                   />
                 </div>
 
-                <div className="space-y-2">
-                  <Label htmlFor="income" className="text-slate-300">Annual Family Income ($)</Label>
+                <div className="space-y-3">
+                  <Label htmlFor="satScore" className="text-slate-200 text-base font-medium">SAT Score</Label>
+                  <Input
+                    id="satScore"
+                    type="number"
+                    min="400"
+                    max="1600"
+                    placeholder="1200"
+                    value={formData.satScore}
+                    onChange={(e) => setFormData({...formData, satScore: e.target.value})}
+                    className="bg-slate-800/80 border-slate-700 text-white h-12 hover:border-emerald-500/50 transition-colors"
+                    required
+                  />
+                </div>
+
+                <div className="space-y-3">
+                  <Label htmlFor="income" className="text-slate-200 text-base font-medium">Annual Family Income ($)</Label>
                   <Input
                     id="income"
                     type="number"
                     placeholder="75000"
                     value={formData.income}
                     onChange={(e) => setFormData({...formData, income: e.target.value})}
-                    className="bg-slate-800 border-slate-700 text-white"
+                    className="bg-slate-800/80 border-slate-700 text-white h-12 hover:border-emerald-500/50 transition-colors"
                     required
                   />
                 </div>
               </div>
 
-              <div className="grid md:grid-cols-2 gap-6">
-                <div className="space-y-2">
-                  <Label htmlFor="major" className="text-slate-300">Intended Major</Label>
+              <div className="grid md:grid-cols-3 gap-8">
+                <div className="space-y-3">
+                  <Label htmlFor="state" className="text-slate-200 text-base font-medium">State</Label>
+                  <Select value={formData.state} onValueChange={(value) => setFormData({...formData, state: value})}>
+                    <SelectTrigger className="bg-slate-800/80 border-slate-700 text-white h-12 hover:border-emerald-500/50 transition-colors">
+                      <SelectValue placeholder="Select your state" />
+                    </SelectTrigger>
+                    <SelectContent className="bg-slate-800 border-slate-700">
+                      <SelectItem value="California" className="text-white">California</SelectItem>
+                      <SelectItem value="Texas" className="text-white">Texas</SelectItem>
+                      <SelectItem value="Florida" className="text-white">Florida</SelectItem>
+                      <SelectItem value="New York" className="text-white">New York</SelectItem>
+                      <SelectItem value="Illinois" className="text-white">Illinois</SelectItem>
+                      <SelectItem value="Georgia" className="text-white">Georgia</SelectItem>
+                      <SelectItem value="Virginia" className="text-white">Virginia</SelectItem>
+                      <SelectItem value="North Carolina" className="text-white">North Carolina</SelectItem>
+                      <SelectItem value="Other" className="text-white">Other State</SelectItem>
+                    </SelectContent>
+                  </Select>
+                </div>
+
+                <div className="space-y-3">
+                  <Label htmlFor="major" className="text-slate-200 text-base font-medium">Intended Major</Label>
                   <Select value={formData.major} onValueChange={(value) => setFormData({...formData, major: value})}>
-                    <SelectTrigger className="bg-slate-800 border-slate-700 text-white">
+                    <SelectTrigger className="bg-slate-800/80 border-slate-700 text-white h-12 hover:border-emerald-500/50 transition-colors">
                       <SelectValue placeholder="Any major" />
                     </SelectTrigger>
                     <SelectContent className="bg-slate-800 border-slate-700">
@@ -102,10 +143,10 @@ const Scholarships = () => {
                   </Select>
                 </div>
 
-                <div className="space-y-2">
-                  <Label htmlFor="demographic" className="text-slate-300">Demographic Category</Label>
+                <div className="space-y-3">
+                  <Label htmlFor="demographic" className="text-slate-200 text-base font-medium">Demographic Category</Label>
                   <Select value={formData.demographic} onValueChange={(value) => setFormData({...formData, demographic: value})}>
-                    <SelectTrigger className="bg-slate-800 border-slate-700 text-white">
+                    <SelectTrigger className="bg-slate-800/80 border-slate-700 text-white h-12 hover:border-emerald-500/50 transition-colors">
                       <SelectValue placeholder="Select category" />
                     </SelectTrigger>
                     <SelectContent className="bg-slate-800 border-slate-700">
@@ -119,7 +160,7 @@ const Scholarships = () => {
 
               <Button 
                 type="submit" 
-                className="w-full bg-emerald-500 hover:bg-emerald-600 text-white py-6 text-lg"
+                className="w-full bg-gradient-to-r from-emerald-500 to-cyan-500 hover:from-emerald-600 hover:to-cyan-600 text-white py-7 text-lg shadow-lg shadow-emerald-500/20 hover:shadow-xl hover:shadow-emerald-500/30 transition-all duration-300 hover:scale-[1.02]"
               >
                 Find Matching Scholarships
               </Button>
