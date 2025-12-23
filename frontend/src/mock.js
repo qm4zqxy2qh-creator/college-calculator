@@ -306,10 +306,13 @@ export const findAlternatives = (selectedCollege, selectedMajor, healthStatus) =
 };
 
 // Match scholarships
-export const matchScholarships = (gpa, major, state, income, demographic) => {
-  return mockScholarships.filter(scholarship => {
+export const matchScholarships = (gpa, satScore, major, state, income, demographic) => {
+  const matches = mockScholarships.filter(scholarship => {
     // Check GPA
     if (gpa < scholarship.g) return false;
+    
+    // Check SAT score
+    if (satScore < scholarship.sat) return false;
     
     // Check income
     if (scholarship.maxIncome && income > scholarship.maxIncome) return false;
@@ -320,6 +323,12 @@ export const matchScholarships = (gpa, major, state, income, demographic) => {
     // Check major
     if (scholarship.m !== "any" && scholarship.m !== major) return false;
     
+    // Check state - scholarship must be either "any" state or match the user's state
+    if (scholarship.state !== "any" && scholarship.state !== state) return false;
+    
     return true;
   });
+  
+  // Sort by award amount (highest first)
+  return matches.sort((a, b) => b.a - a.a);
 };
