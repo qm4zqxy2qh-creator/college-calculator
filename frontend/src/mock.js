@@ -62,17 +62,53 @@ export const mockColleges = {
     r: "Top 10",
     majors: ["Finance", "Economics", "Business Analytics"]
   },
-  "NYU": {
-    t: 60000, h: 22000, m: 8000, f: 3000,
-    a: 13,
-    r: "Top 30",
-    majors: ["Finance", "Business", "Economics"]
+  "Caltech": {
+    t: 61000, h: 19000, m: 7400, f: 2900,
+    a: 3,
+    r: "Top 10",
+    majors: ["Engineering", "Economics", "Applied Math", "Data Science"]
   },
-  "USC": {
-    t: 64000, h: 21000, m: 7800, f: 3000,
-    a: 12,
-    r: "Top 30",
-    majors: ["Finance", "Business Administration", "Economics"]
+  "Dartmouth College": {
+    t: 62000, h: 18500, m: 7300, f: 2800,
+    a: 6,
+    r: "Top 10",
+    majors: ["Economics", "Government", "Engineering"]
+  },
+  "Brown University": {
+    t: 64000, h: 19500, m: 7500, f: 3000,
+    a: 5,
+    r: "Top 10",
+    majors: ["Economics", "Applied Math", "Computer Science"]
+  },
+  "Cornell University": {
+    t: 63000, h: 19000, m: 7400, f: 2900,
+    a: 8,
+    r: "Top 20",
+    majors: ["Economics", "Business", "Engineering"]
+  },
+  "Rice University": {
+    t: 56000, h: 17500, m: 7100, f: 2700,
+    a: 9,
+    r: "Top 20",
+    majors: ["Economics", "Engineering", "Business"]
+  },
+  "Vanderbilt University": {
+    t: 60000, h: 18500, m: 7300, f: 2900,
+    a: 7,
+    r: "Top 20",
+    majors: ["Economics", "Finance", "Business"]
+  },
+  "Notre Dame": {
+    t: 61000, h: 18000, m: 7200, f: 2800,
+    a: 13,
+    r: "Top 20",
+    majors: ["Finance", "Economics", "Business"]
+  },
+  "Washington University St Louis": {
+    t: 61000, h: 18500, m: 7300, f: 2900,
+    a: 11,
+    r: "Top 20",
+    majors: ["Economics", "Business", "Finance"]
   },
   "UCLA": {
     t: 46000, h: 18000, m: 7200, f: 2500,
@@ -85,6 +121,36 @@ export const mockColleges = {
     a: 11,
     r: "Top 20",
     majors: ["Economics", "Business Administration", "Data Science"]
+  },
+  "Georgetown University": {
+    t: 62000, h: 19500, m: 7500, f: 3000,
+    a: 12,
+    r: "Top 30",
+    majors: ["Economics", "Finance", "Business"]
+  },
+  "NYU": {
+    t: 60000, h: 22000, m: 8000, f: 3000,
+    a: 13,
+    r: "Top 30",
+    majors: ["Finance", "Business", "Economics"]
+  },
+  "USC": {
+    t: 64000, h: 21000, m: 7800, f: 3000,
+    a: 12,
+    r: "Top 30",
+    majors: ["Finance", "Business Administration", "Economics"]
+  },
+  "Carnegie Mellon": {
+    t: 62000, h: 19000, m: 7500, f: 2800,
+    a: 11,
+    r: "Top 30",
+    majors: ["Economics", "Business Administration", "Statistics"]
+  },
+  "Emory University": {
+    t: 58000, h: 17500, m: 7100, f: 2700,
+    a: 11,
+    r: "Top 30",
+    majors: ["Economics", "Business", "Finance"]
   },
   "University of Michigan": {
     t: 55000, h: 18000, m: 7000, f: 2500,
@@ -104,35 +170,23 @@ export const mockColleges = {
     r: "Top 30",
     majors: ["Business Administration", "Economics", "Finance"]
   },
-  "Georgia Tech": {
-    t: 42000, h: 15000, m: 6600, f: 2200,
+  "Wake Forest University": {
+    t: 61000, h: 18500, m: 7300, f: 2900,
+    a: 22,
+    r: "Top 30",
+    majors: ["Business", "Economics", "Finance"]
+  },
+  "University of Rochester": {
+    t: 60000, h: 18000, m: 7200, f: 2800,
+    a: 35,
+    r: "Top 40",
+    majors: ["Economics", "Business", "Finance"]
+  },
+  "Boston College": {
+    t: 63000, h: 19000, m: 7400, f: 2900,
     a: 17,
     r: "Top 40",
-    majors: ["Industrial Engineering", "Economics", "Analytics"]
-  },
-  "University of Florida": {
-    t: 28000, h: 12000, m: 6000, f: 2000,
-    a: 23,
-    r: "Top 30",
-    majors: ["Finance", "Business Administration", "Economics"]
-  },
-  "Vanderbilt University": {
-    t: 60000, h: 18500, m: 7300, f: 2900,
-    a: 7,
-    r: "Top 20",
-    majors: ["Economics", "Finance", "Business"]
-  },
-  "Carnegie Mellon": {
-    t: 62000, h: 19000, m: 7500, f: 2800,
-    a: 11,
-    r: "Top 30",
-    majors: ["Economics", "Business Administration", "Statistics"]
-  },
-  "Emory University": {
-    t: 58000, h: 17500, m: 7100, f: 2700,
-    a: 11,
-    r: "Top 30",
-    majors: ["Economics", "Business", "Finance"]
+    majors: ["Finance", "Economics", "Business"]
   },
   "Boston University": {
     t: 61000, h: 19000, m: 7400, f: 2900,
@@ -140,17 +194,167 @@ export const mockColleges = {
     r: "Top 40",
     majors: ["Economics", "Business Administration", "Finance"]
   },
-  "University of Wisconsin": {
-    t: 43000, h: 15500, m: 6700, f: 2400,
-    a: 49,
+  "Georgia Tech": {
+    t: 42000, h: 15000, m: 6600, f: 2200,
+    a: 17,
     r: "Top 40",
-    majors: ["Economics", "Finance", "Business"]
+    majors: ["Industrial Engineering", "Economics", "Analytics"]
+  },
+  "UC San Diego": {
+    t: 46000, h: 17500, m: 7100, f: 2500,
+    a: 24,
+    r: "Top 40",
+    majors: ["Economics", "Business", "Data Science"]
+  },
+  "UC Irvine": {
+    t: 44000, h: 17000, m: 6900, f: 2400,
+    a: 21,
+    r: "Top 40",
+    majors: ["Economics", "Business Administration", "Finance"]
+  },
+  "UC Davis": {
+    t: 45000, h: 17500, m: 7000, f: 2500,
+    a: 37,
+    r: "Top 40",
+    majors: ["Economics", "Business", "Finance"]
+  },
+  "UC Santa Barbara": {
+    t: 45000, h: 17500, m: 7000, f: 2400,
+    a: 26,
+    r: "Top 40",
+    majors: ["Economics", "Statistics", "Business"]
+  },
+  "University of Florida": {
+    t: 28000, h: 12000, m: 6000, f: 2000,
+    a: 23,
+    r: "Top 30",
+    majors: ["Finance", "Business Administration", "Economics"]
   },
   "University of Texas Austin": {
     t: 42000, h: 14500, m: 6500, f: 2300,
     a: 29,
     r: "Top 40",
     majors: ["Economics", "Finance", "Business"]
+  },
+  "University of Wisconsin": {
+    t: 43000, h: 15500, m: 6700, f: 2400,
+    a: 49,
+    r: "Top 40",
+    majors: ["Economics", "Finance", "Business"]
+  },
+  "University of Illinois": {
+    t: 44000, h: 16000, m: 6800, f: 2400,
+    a: 45,
+    r: "Top 40",
+    majors: ["Economics", "Finance", "Business"]
+  },
+  "Penn State University": {
+    t: 39000, h: 14500, m: 6500, f: 2300,
+    a: 49,
+    r: "Top 40",
+    majors: ["Economics", "Finance", "Business"]
+  },
+  "Ohio State University": {
+    t: 36000, h: 13500, m: 6300, f: 2200,
+    a: 52,
+    r: "Top 40",
+    majors: ["Economics", "Finance", "Business"]
+  },
+  "Purdue University": {
+    t: 41000, h: 15000, m: 6600, f: 2300,
+    a: 49,
+    r: "Top 40",
+    majors: ["Economics", "Business", "Finance"]
+  },
+  "University of Washington": {
+    t: 43000, h: 15500, m: 6700, f: 2400,
+    a: 48,
+    r: "Top 40",
+    majors: ["Economics", "Business", "Finance"]
+  },
+  "Tulane University": {
+    t: 61000, h: 18500, m: 7300, f: 2900,
+    a: 11,
+    r: "Top 40",
+    majors: ["Finance", "Economics", "Business"]
+  },
+  "University of Miami": {
+    t: 56000, h: 17500, m: 7100, f: 2700,
+    a: 19,
+    r: "Top 40",
+    majors: ["Finance", "Business", "Economics"]
+  },
+  "Florida State University": {
+    t: 26000, h: 11500, m: 5900, f: 2000,
+    a: 32,
+    r: "Top 40",
+    majors: ["Finance", "Business", "Economics"]
+  },
+  "Rutgers University": {
+    t: 39000, h: 14500, m: 6500, f: 2300,
+    a: 50,
+    r: "Top 40",
+    majors: ["Economics", "Business", "Finance"]
+  },
+  "University of Maryland": {
+    t: 41000, h: 15000, m: 6600, f: 2400,
+    a: 44,
+    r: "Top 40",
+    majors: ["Economics", "Business", "Finance"]
+  },
+  "University of Pittsburgh": {
+    t: 38000, h: 14000, m: 6400, f: 2200,
+    a: 49,
+    r: "Top 40",
+    majors: ["Economics", "Business", "Finance"]
+  },
+  "Indiana University": {
+    t: 38000, h: 14500, m: 6500, f: 2300,
+    a: 68,
+    r: "Top 40",
+    majors: ["Finance", "Business", "Economics"]
+  },
+  "Arizona State University": {
+    t: 32000, h: 13000, m: 6200, f: 2100,
+    a: 88,
+    r: "Top 40",
+    majors: ["Business", "Economics", "Finance"]
+  },
+  "University of Arizona": {
+    t: 34000, h: 13500, m: 6300, f: 2100,
+    a: 87,
+    r: "Top 40",
+    majors: ["Economics", "Business", "Finance"]
+  },
+  "University of Colorado Boulder": {
+    t: 39000, h: 15000, m: 6600, f: 2300,
+    a: 79,
+    r: "Top 40",
+    majors: ["Economics", "Business", "Finance"]
+  },
+  "University of Oregon": {
+    t: 39000, h: 14500, m: 6500, f: 2300,
+    a: 86,
+    r: "Top 40",
+    majors: ["Economics", "Business", "Finance"]
+  },
+  "Michigan State University": {
+    t: 41000, h: 15000, m: 6600, f: 2300,
+    a: 88,
+    r: "Top 40",
+    majors: ["Economics", "Business", "Finance"]
+  },
+  "Iowa State University": {
+    t: 31000, h: 13000, m: 6200, f: 2100,
+    a: 90,
+    r: "Top 40",
+    majors: ["Economics", "Business", "Finance"]
+  },
+  "University of Minnesota": {
+    t: 42000, h: 15500, m: 6700, f: 2400,
+    a: 75,
+    r: "Top 40",
+    majors: ["Economics", "Business", "Finance"]
   }
 };
 
