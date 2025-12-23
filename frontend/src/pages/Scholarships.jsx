@@ -11,10 +11,8 @@ const Scholarships = () => {
   const [formData, setFormData] = useState({
     gpa: '',
     satScore: '',
-    major: 'any',
     state: '',
-    income: '',
-    demographic: 'any'
+    income: ''
   });
 
   const [matches, setMatches] = useState([]);
@@ -25,10 +23,8 @@ const Scholarships = () => {
     const results = matchScholarships(
       Number(formData.gpa),
       Number(formData.satScore),
-      formData.major,
       formData.state,
-      Number(formData.income),
-      formData.demographic
+      Number(formData.income)
     );
     setMatches(results);
     setSearched(true);
