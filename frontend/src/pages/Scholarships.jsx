@@ -171,29 +171,63 @@ const Scholarships = () => {
           {searched && (
             <div>
               {matches.length > 0 ? (
-                <div className="space-y-4">
-                  <h2 className="text-2xl font-bold text-white mb-6">
-                    {matches.length} Scholarship{matches.length !== 1 ? 's' : ''} Found
-                  </h2>
+                <div className="space-y-6">
+                  <div className="flex items-center justify-between mb-8">
+                    <h2 className="text-3xl font-bold text-white">
+                      {matches.length} Scholarship{matches.length !== 1 ? 's' : ''} Found
+                    </h2>
+                    <div className="text-slate-400 text-sm">
+                      Sorted by award amount
+                    </div>
+                  </div>
                   {matches.map((scholarship, index) => (
-                    <Card key={index} className="bg-slate-900/50 border-slate-800 p-6">
-                      <div className="flex justify-between items-start">
-                        <div className="flex-1">
-                          <h3 className="text-xl font-semibold text-white mb-2">{scholarship.name}</h3>
-                          <div className="space-y-1 text-sm text-slate-400 mb-4">
-                            <p>Award Amount: <span className="text-emerald-400 font-semibold">${scholarship.a.toLocaleString()}</span></p>
-                            <p>Minimum GPA: <span className="text-white">{scholarship.g}</span></p>
-                            {scholarship.maxIncome && (
-                              <p>Max Family Income: <span className="text-white">${scholarship.maxIncome.toLocaleString()}</span></p>
-                            )}
+                    <Card key={index} className="bg-gradient-to-br from-slate-900/90 to-slate-900/50 backdrop-blur-sm border-slate-800/50 p-8 shadow-xl hover:shadow-emerald-500/10 hover:border-emerald-500/30 transition-all duration-300 hover:-translate-y-1">
+                      <div className="flex justify-between items-start flex-wrap gap-6">
+                        <div className="flex-1 min-w-[250px]">
+                          <h3 className="text-2xl font-semibold text-white mb-3">{scholarship.name}</h3>
+                          <div className="grid grid-cols-2 gap-4 mb-4">
+                            <div className="space-y-2">
+                              <div className="flex items-center gap-2">
+                                <div className="w-2 h-2 bg-emerald-400 rounded-full"></div>
+                                <p className="text-sm text-slate-400">Award: <span className="text-emerald-400 font-semibold text-lg">${scholarship.a.toLocaleString()}</span></p>
+                              </div>
+                              <div className="flex items-center gap-2">
+                                <div className="w-2 h-2 bg-cyan-400 rounded-full"></div>
+                                <p className="text-sm text-slate-400">Min GPA: <span className="text-white font-medium">{scholarship.g}</span></p>
+                              </div>
+                              <div className="flex items-center gap-2">
+                                <div className="w-2 h-2 bg-cyan-400 rounded-full"></div>
+                                <p className="text-sm text-slate-400">Min SAT: <span className="text-white font-medium">{scholarship.sat}</span></p>
+                              </div>
+                            </div>
+                            <div className="space-y-2">
+                              {scholarship.state !== "any" && (
+                                <div className="flex items-center gap-2">
+                                  <div className="w-2 h-2 bg-purple-400 rounded-full"></div>
+                                  <p className="text-sm text-slate-400">State: <span className="text-purple-400 font-medium">{scholarship.state}</span></p>
+                                </div>
+                              )}
+                              {scholarship.maxIncome && (
+                                <div className="flex items-center gap-2">
+                                  <div className="w-2 h-2 bg-amber-400 rounded-full"></div>
+                                  <p className="text-sm text-slate-400">Max Income: <span className="text-white font-medium">${scholarship.maxIncome.toLocaleString()}</span></p>
+                                </div>
+                              )}
+                              {scholarship.state === "any" && (
+                                <div className="flex items-center gap-2">
+                                  <div className="w-2 h-2 bg-emerald-400 rounded-full"></div>
+                                  <p className="text-sm text-emerald-400 font-medium">National Scholarship</p>
+                                </div>
+                              )}
+                            </div>
                           </div>
                           <a 
                             href={scholarship.u} 
                             target="_blank" 
                             rel="noopener noreferrer"
-                            className="inline-flex items-center gap-2 text-emerald-400 hover:text-emerald-300 transition-colors"
+                            className="inline-flex items-center gap-2 bg-gradient-to-r from-emerald-500 to-cyan-500 hover:from-emerald-600 hover:to-cyan-600 text-white px-6 py-3 rounded-lg transition-all duration-300 hover:scale-105 shadow-lg shadow-emerald-500/20"
                           >
-                            <span>Apply Now</span>
+                            <span className="font-medium">Apply Now</span>
                             <ExternalLink className="w-4 h-4" />
                           </a>
                         </div>
@@ -202,10 +236,24 @@ const Scholarships = () => {
                   ))}
                 </div>
               ) : (
-                <Card className="bg-slate-900/50 border-slate-800 p-12 text-center">
-                  <p className="text-xl text-slate-400">
-                    No scholarships match your current criteria. Try adjusting your filters or check back later.
-                  </p>
+                <Card className="bg-gradient-to-br from-slate-900/90 to-slate-900/50 backdrop-blur-sm border-slate-800/50 p-16 text-center shadow-2xl">
+                  <div className="max-w-md mx-auto">
+                    <div className="w-20 h-20 bg-slate-800/50 rounded-full flex items-center justify-center mx-auto mb-6">
+                      <Award className="w-10 h-10 text-slate-600" />
+                    </div>
+                    <h3 className="text-2xl font-semibold text-white mb-4">No Scholarships Found</h3>
+                    <p className="text-lg text-slate-400 mb-6">
+                      No scholarships match your current criteria. Try adjusting your filters or check back later as we add more scholarships.
+                    </p>
+                    <div className="bg-slate-800/30 rounded-lg p-4 text-left">
+                      <p className="text-sm text-slate-400 mb-2 font-semibold">Tips:</p>
+                      <ul className="text-sm text-slate-500 space-y-1 list-disc list-inside">
+                        <li>Lower your GPA or SAT score requirements</li>
+                        <li>Select "Any" for major or demographic</li>
+                        <li>Check if your state has specific programs</li>
+                      </ul>
+                    </div>
+                  </div>
                 </Card>
               )}
             </div>
