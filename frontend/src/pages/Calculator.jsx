@@ -14,7 +14,8 @@ const Calculator = () => {
     scholarships: '',
     grants: '',
     loans: '',
-    major: ''
+    major: '',
+    savings: ''
   });
 
   const [results, setResults] = useState(null);
