@@ -537,8 +537,14 @@ export const calculateNetCost = (college, scholarships, grants, loans, savings =
   if (!collegeData) return null;
   
   const stickerPrice = collegeData.t + collegeData.h + collegeData.m + collegeData.f;
+  
+  // Annual net cost = sticker price minus scholarships and grants
   const annualNetCost = stickerPrice - scholarships - grants;
+  
+  // 4-year cost is 4x the annual net cost
   const fourYearCost = annualNetCost * 4;
+  
+  // After applying one-time college savings
   const fourYearCostAfterSavings = Math.max(0, fourYearCost - savings);
   
   return {
@@ -547,6 +553,7 @@ export const calculateNetCost = (college, scholarships, grants, loans, savings =
     fourYearCost,
     fourYearCostAfterSavings,
     savings,
+    totalScholarshipsGrants: scholarships + grants,
     breakdown: {
       tuition: collegeData.t,
       housing: collegeData.h,
