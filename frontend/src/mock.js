@@ -786,6 +786,614 @@ export const mockColleges = {
     a: 80,
     r: "Top 40",
     majors: ["Engineering", "Business", "Economics"]
+  },
+
+  // Additional 100 Colleges
+  "Villanova University": {
+    t: 59000, h: 17500, m: 7100, f: 2700,
+    a: 23,
+    r: "Top 40",
+    majors: ["Business", "Economics", "Finance"]
+  },
+  "Pepperdine University": {
+    t: 60000, h: 18000, m: 7200, f: 2800,
+    a: 32,
+    r: "Top 40",
+    majors: ["Business", "Economics", "Finance"]
+  },
+  "Santa Clara University": {
+    t: 56000, h: 17500, m: 7100, f: 2700,
+    a: 49,
+    r: "Top 40",
+    majors: ["Business", "Engineering", "Economics"]
+  },
+  "Loyola Marymount": {
+    t: 54000, h: 17000, m: 6900, f: 2600,
+    a: 47,
+    r: "Top 40",
+    majors: ["Business", "Economics", "Finance"]
+  },
+  "University of San Diego": {
+    t: 55000, h: 17500, m: 7100, f: 2700,
+    a: 53,
+    r: "Top 40",
+    majors: ["Business", "Economics", "Finance"]
+  },
+  "Chapman University": {
+    t: 58000, h: 17500, m: 7100, f: 2700,
+    a: 54,
+    r: "Top 40",
+    majors: ["Business", "Film", "Economics"]
+  },
+  "Gonzaga University": {
+    t: 48000, h: 15500, m: 6700, f: 2400,
+    a: 70,
+    r: "Top 40",
+    majors: ["Business", "Engineering", "Economics"]
+  },
+  "University of San Francisco": {
+    t: 52000, h: 17000, m: 6900, f: 2600,
+    a: 71,
+    r: "Top 40",
+    majors: ["Business", "Economics", "Nursing"]
+  },
+  "Seattle University": {
+    t: 49000, h: 16000, m: 6800, f: 2500,
+    a: 82,
+    r: "Top 40",
+    majors: ["Business", "Nursing", "Engineering"]
+  },
+  "University of Portland": {
+    t: 50000, h: 16000, m: 6800, f: 2500,
+    a: 78,
+    r: "Top 40",
+    majors: ["Engineering", "Business", "Nursing"]
+  },
+  "Marquette University": {
+    t: 46000, h: 15500, m: 6700, f: 2400,
+    a: 82,
+    r: "Top 40",
+    majors: ["Business", "Engineering", "Health Sciences"]
+  },
+  "DePaul University": {
+    t: 43000, h: 15000, m: 6600, f: 2300,
+    a: 68,
+    r: "Top 40",
+    majors: ["Business", "Computer Science", "Economics"]
+  },
+  "Loyola University Chicago": {
+    t: 47000, h: 15500, m: 6700, f: 2400,
+    a: 79,
+    r: "Top 40",
+    majors: ["Business", "Nursing", "Psychology"]
+  },
+  "Xavier University": {
+    t: 43000, h: 14500, m: 6500, f: 2300,
+    a: 84,
+    r: "Top 40",
+    majors: ["Business", "Nursing", "Education"]
+  },
+  "Creighton University": {
+    t: 44000, h: 14500, m: 6500, f: 2300,
+    a: 76,
+    r: "Top 40",
+    majors: ["Business", "Health Sciences", "Nursing"]
+  },
+  "Butler University": {
+    t: 45000, h: 15000, m: 6600, f: 2400,
+    a: 75,
+    r: "Top 40",
+    majors: ["Business", "Pharmacy", "Education"]
+  },
+  "Providence College": {
+    t: 56000, h: 17000, m: 6900, f: 2600,
+    a: 51,
+    r: "Top 40",
+    majors: ["Business", "Economics", "Education"]
+  },
+  "Fairfield University": {
+    t: 52000, h: 16500, m: 6800, f: 2500,
+    a: 58,
+    r: "Top 40",
+    majors: ["Business", "Nursing", "Engineering"]
+  },
+  "University of Dayton": {
+    t: 45000, h: 15000, m: 6600, f: 2400,
+    a: 72,
+    r: "Top 40",
+    majors: ["Engineering", "Business", "Education"]
+  },
+  "St. Louis University": {
+    t: 48000, h: 15500, m: 6700, f: 2400,
+    a: 85,
+    r: "Top 40",
+    majors: ["Business", "Health Sciences", "Engineering"]
+  },
+  "University of Denver": {
+    t: 54000, h: 16500, m: 6800, f: 2500,
+    a: 59,
+    r: "Top 40",
+    majors: ["Business", "Engineering", "International Studies"]
+  },
+  "SMU": {
+    t: 60000, h: 18000, m: 7200, f: 2800,
+    a: 52,
+    r: "Top 40",
+    majors: ["Business", "Engineering", "Arts"]
+  },
+  "TCU": {
+    t: 52000, h: 16500, m: 6800, f: 2500,
+    a: 47,
+    r: "Top 40",
+    majors: ["Business", "Nursing", "Communication"]
+  },
+  "Baylor University": {
+    t: 50000, h: 16000, m: 6800, f: 2500,
+    a: 46,
+    r: "Top 40",
+    majors: ["Business", "Engineering", "Pre-Med"]
+  },
+  "American University": {
+    t: 52000, h: 17000, m: 6900, f: 2600,
+    a: 64,
+    r: "Top 40",
+    majors: ["International Relations", "Political Science", "Business"]
+  },
+  "George Washington University": {
+    t: 59000, h: 18500, m: 7300, f: 2900,
+    a: 43,
+    r: "Top 40",
+    majors: ["International Affairs", "Business", "Political Science"]
+  },
+  "Hofstra University": {
+    t: 49000, h: 16000, m: 6800, f: 2500,
+    a: 69,
+    r: "Top 40",
+    majors: ["Business", "Communications", "Education"]
+  },
+  "Pace University": {
+    t: 47000, h: 17000, m: 6900, f: 2600,
+    a: 76,
+    r: "Top 40",
+    majors: ["Business", "Computer Science", "Nursing"]
+  },
+  "Ithaca College": {
+    t: 48000, h: 16000, m: 6800, f: 2500,
+    a: 75,
+    r: "Top 40",
+    majors: ["Communications", "Business", "Music"]
+  },
+  "Quinnipiac University": {
+    t: 50000, h: 16000, m: 6800, f: 2500,
+    a: 73,
+    r: "Top 40",
+    majors: ["Health Sciences", "Business", "Communications"]
+  },
+  "Elon University": {
+    t: 38000, h: 14000, m: 6400, f: 2200,
+    a: 78,
+    r: "Top 40",
+    majors: ["Business", "Communications", "Education"]
+  },
+  "High Point University": {
+    t: 39000, h: 14500, m: 6500, f: 2300,
+    a: 77,
+    r: "Top 40",
+    majors: ["Business", "Communications", "Education"]
+  },
+  "Belmont University": {
+    t: 38000, h: 14000, m: 6400, f: 2200,
+    a: 82,
+    r: "Top 40",
+    majors: ["Music Business", "Business", "Nursing"]
+  },
+  "Samford University": {
+    t: 35000, h: 13500, m: 6300, f: 2100,
+    a: 83,
+    r: "Top 40",
+    majors: ["Business", "Nursing", "Pharmacy"]
+  },
+  "Furman University": {
+    t: 53000, h: 16500, m: 6800, f: 2500,
+    a: 64,
+    r: "Top 40",
+    majors: ["Business", "Political Science", "Health Sciences"]
+  },
+  "Rhodes College": {
+    t: 50000, h: 16000, m: 6800, f: 2500,
+    a: 54,
+    r: "Top 40",
+    majors: ["Business", "International Studies", "Biology"]
+  },
+  "College of Charleston": {
+    t: 29000, h: 12500, m: 6100, f: 2000,
+    a: 76,
+    r: "Top 40",
+    majors: ["Business", "Marine Biology", "Education"]
+  },
+  "James Madison University": {
+    t: 30000, h: 12500, m: 6100, f: 2000,
+    a: 71,
+    r: "Top 40",
+    majors: ["Business", "Engineering", "Education"]
+  },
+  "College of William & Mary": {
+    t: 48000, h: 16000, m: 6800, f: 2500,
+    a: 37,
+    r: "Top 40",
+    majors: ["Business", "Government", "Economics"]
+  },
+  "Miami University Ohio": {
+    t: 37000, h: 14000, m: 6400, f: 2200,
+    a: 88,
+    r: "Top 40",
+    majors: ["Business", "Engineering", "Education"]
+  },
+  "University of Vermont": {
+    t: 45000, h: 15500, m: 6700, f: 2400,
+    a: 60,
+    r: "Top 40",
+    majors: ["Business", "Environmental Studies", "Engineering"]
+  },
+  "University of New Hampshire": {
+    t: 35000, h: 13500, m: 6300, f: 2100,
+    a: 87,
+    r: "Top 40",
+    majors: ["Business", "Engineering", "Marine Science"]
+  },
+  "University of Rhode Island": {
+    t: 33000, h: 13000, m: 6200, f: 2100,
+    a: 76,
+    r: "Top 40",
+    majors: ["Business", "Pharmacy", "Engineering"]
+  },
+  "University of Maine": {
+    t: 32000, h: 12500, m: 6100, f: 2000,
+    a: 94,
+    r: "Top 40",
+    majors: ["Engineering", "Business", "Marine Science"]
+  },
+  "Clemson University": {
+    t: 37000, h: 13500, m: 6300, f: 2200,
+    a: 43,
+    r: "Top 40",
+    majors: ["Engineering", "Business", "Agriculture"]
+  },
+  "University of Alabama Birmingham": {
+    t: 30000, h: 12500, m: 6100, f: 2000,
+    a: 87,
+    r: "Top 40",
+    majors: ["Health Sciences", "Business", "Engineering"]
+  },
+  "University of Memphis": {
+    t: 28000, h: 12000, m: 6000, f: 2000,
+    a: 95,
+    r: "Top 40",
+    majors: ["Business", "Engineering", "Education"]
+  },
+  "East Carolina University": {
+    t: 27000, h: 11500, m: 5900, f: 2000,
+    a: 93,
+    r: "Top 40",
+    majors: ["Business", "Health Sciences", "Education"]
+  },
+  "Old Dominion University": {
+    t: 31000, h: 12500, m: 6100, f: 2000,
+    a: 96,
+    r: "Top 40",
+    majors: ["Engineering", "Business", "Education"]
+  },
+  "George Mason University": {
+    t: 35000, h: 13500, m: 6300, f: 2100,
+    a: 90,
+    r: "Top 40",
+    majors: ["Business", "Engineering", "Public Policy"]
+  },
+  "VCU": {
+    t: 33000, h: 13000, m: 6200, f: 2100,
+    a: 91,
+    r: "Top 40",
+    majors: ["Arts", "Business", "Health Sciences"]
+  },
+  "Towson University": {
+    t: 29000, h: 12000, m: 6000, f: 2000,
+    a: 79,
+    r: "Top 40",
+    majors: ["Business", "Education", "Health Sciences"]
+  },
+  "University of Maryland Baltimore County": {
+    t: 31000, h: 12500, m: 6100, f: 2000,
+    a: 61,
+    r: "Top 40",
+    majors: ["Engineering", "Computer Science", "Biology"]
+  },
+  "Rowan University": {
+    t: 30000, h: 12500, m: 6100, f: 2000,
+    a: 77,
+    r: "Top 40",
+    majors: ["Engineering", "Business", "Education"]
+  },
+  "Montclair State": {
+    t: 29000, h: 12000, m: 6000, f: 2000,
+    a: 75,
+    r: "Top 40",
+    majors: ["Business", "Education", "Arts"]
+  },
+  "Seton Hall University": {
+    t: 45000, h: 15000, m: 6600, f: 2400,
+    a: 75,
+    r: "Top 40",
+    majors: ["Business", "Nursing", "Diplomacy"]
+  },
+  "Stevens Institute of Technology": {
+    t: 56000, h: 17500, m: 7100, f: 2700,
+    a: 46,
+    r: "Top 40",
+    majors: ["Engineering", "Computer Science", "Business"]
+  },
+  "Worcester Polytechnic": {
+    t: 54000, h: 17000, m: 6900, f: 2600,
+    a: 57,
+    r: "Top 40",
+    majors: ["Engineering", "Computer Science", "Business"]
+  },
+  "Rochester Institute of Technology": {
+    t: 51000, h: 16500, m: 6800, f: 2500,
+    a: 67,
+    r: "Top 40",
+    majors: ["Engineering", "Computer Science", "Business"]
+  },
+  "Clarkson University": {
+    t: 52000, h: 16000, m: 6800, f: 2500,
+    a: 78,
+    r: "Top 40",
+    majors: ["Engineering", "Business", "Health Sciences"]
+  },
+  "Union College": {
+    t: 58000, h: 17500, m: 7100, f: 2700,
+    a: 46,
+    r: "Top 40",
+    majors: ["Engineering", "Economics", "Political Science"]
+  },
+  "Trinity College": {
+    t: 60000, h: 18000, m: 7200, f: 2800,
+    a: 36,
+    r: "Top 40",
+    majors: ["Economics", "Political Science", "Neuroscience"]
+  },
+  "Connecticut College": {
+    t: 58000, h: 17500, m: 7100, f: 2700,
+    a: 40,
+    r: "Top 40",
+    majors: ["Economics", "Government", "Psychology"]
+  },
+  "Lafayette College": {
+    t: 56000, h: 17000, m: 6900, f: 2600,
+    a: 31,
+    r: "Top 40",
+    majors: ["Engineering", "Economics", "Government"]
+  },
+  "Bucknell University": {
+    t: 58000, h: 17500, m: 7100, f: 2700,
+    a: 35,
+    r: "Top 40",
+    majors: ["Engineering", "Business", "Economics"]
+  },
+  "Colgate University": {
+    t: 60000, h: 18000, m: 7200, f: 2800,
+    a: 17,
+    r: "Top 40",
+    majors: ["Economics", "Political Science", "Biology"]
+  },
+  "Hamilton College": {
+    t: 59000, h: 17500, m: 7100, f: 2700,
+    a: 16,
+    r: "Top 40",
+    majors: ["Economics", "Government", "Mathematics"]
+  },
+  "Colby College": {
+    t: 60000, h: 18000, m: 7200, f: 2800,
+    a: 10,
+    r: "Top 40",
+    majors: ["Economics", "Government", "Environmental Science"]
+  },
+  "Bates College": {
+    t: 58000, h: 17500, m: 7100, f: 2700,
+    a: 14,
+    r: "Top 40",
+    majors: ["Economics", "Politics", "Psychology"]
+  },
+  "Bowdoin College": {
+    t: 59000, h: 18000, m: 7200, f: 2800,
+    a: 9,
+    r: "Top 40",
+    majors: ["Economics", "Government", "Neuroscience"]
+  },
+  "Middlebury College": {
+    t: 60000, h: 18000, m: 7200, f: 2800,
+    a: 13,
+    r: "Top 40",
+    majors: ["Economics", "International Studies", "Environmental Studies"]
+  },
+  "Williams College": {
+    t: 60000, h: 18000, m: 7200, f: 2800,
+    a: 13,
+    r: "Top 10",
+    majors: ["Economics", "Political Science", "Mathematics"]
+  },
+  "Amherst College": {
+    t: 60000, h: 18000, m: 7200, f: 2800,
+    a: 9,
+    r: "Top 10",
+    majors: ["Economics", "Political Science", "English"]
+  },
+  "Swarthmore College": {
+    t: 56000, h: 17000, m: 6900, f: 2600,
+    a: 9,
+    r: "Top 10",
+    majors: ["Economics", "Engineering", "Political Science"]
+  },
+  "Haverford College": {
+    t: 58000, h: 17500, m: 7100, f: 2700,
+    a: 18,
+    r: "Top 40",
+    majors: ["Economics", "Political Science", "Biology"]
+  },
+  "Bryn Mawr College": {
+    t: 54000, h: 17000, m: 6900, f: 2600,
+    a: 38,
+    r: "Top 40",
+    majors: ["Economics", "Political Science", "Biology"]
+  },
+  "Barnard College": {
+    t: 59000, h: 18500, m: 7300, f: 2900,
+    a: 11,
+    r: "Top 40",
+    majors: ["Economics", "Political Science", "English"]
+  },
+  "Mount Holyoke College": {
+    t: 52000, h: 16500, m: 6800, f: 2500,
+    a: 52,
+    r: "Top 40",
+    majors: ["Economics", "International Relations", "Biology"]
+  },
+  "Smith College": {
+    t: 54000, h: 17000, m: 6900, f: 2600,
+    a: 32,
+    r: "Top 40",
+    majors: ["Economics", "Government", "Engineering"]
+  },
+  "Wellesley College": {
+    t: 58000, h: 17500, m: 7100, f: 2700,
+    a: 20,
+    r: "Top 40",
+    majors: ["Economics", "Political Science", "Neuroscience"]
+  },
+  "Vassar College": {
+    t: 59000, h: 18000, m: 7200, f: 2800,
+    a: 24,
+    r: "Top 40",
+    majors: ["Economics", "Political Science", "Drama"]
+  },
+  "Wesleyan University": {
+    t: 58000, h: 17500, m: 7100, f: 2700,
+    a: 21,
+    r: "Top 40",
+    majors: ["Economics", "Government", "Film"]
+  },
+  "Oberlin College": {
+    t: 57000, h: 17000, m: 6900, f: 2600,
+    a: 35,
+    r: "Top 40",
+    majors: ["Economics", "Politics", "Music"]
+  },
+  "Kenyon College": {
+    t: 58000, h: 17500, m: 7100, f: 2700,
+    a: 34,
+    r: "Top 40",
+    majors: ["Economics", "Political Science", "English"]
+  },
+  "Denison University": {
+    t: 54000, h: 16500, m: 6800, f: 2500,
+    a: 32,
+    r: "Top 40",
+    majors: ["Economics", "Political Science", "Biology"]
+  },
+  "College of Wooster": {
+    t: 51000, h: 16000, m: 6800, f: 2500,
+    a: 56,
+    r: "Top 40",
+    majors: ["Economics", "Political Science", "Chemistry"]
+  },
+  "Dickinson College": {
+    t: 56000, h: 17000, m: 6900, f: 2600,
+    a: 48,
+    r: "Top 40",
+    majors: ["International Business", "Political Science", "Environmental Science"]
+  },
+  "Franklin & Marshall": {
+    t: 59000, h: 17500, m: 7100, f: 2700,
+    a: 36,
+    r: "Top 40",
+    majors: ["Business", "Government", "Biology"]
+  },
+  "Gettysburg College": {
+    t: 57000, h: 17000, m: 6900, f: 2600,
+    a: 48,
+    r: "Top 40",
+    majors: ["Business", "Political Science", "Biology"]
+  },
+  "Muhlenberg College": {
+    t: 53000, h: 16500, m: 6800, f: 2500,
+    a: 66,
+    r: "Top 40",
+    majors: ["Business", "Biology", "Theatre"]
+  },
+  "Skidmore College": {
+    t: 57000, h: 17500, m: 7100, f: 2700,
+    a: 31,
+    r: "Top 40",
+    majors: ["Business", "Studio Art", "Psychology"]
+  },
+  "Bard College": {
+    t: 56000, h: 17000, m: 6900, f: 2600,
+    a: 60,
+    r: "Top 40",
+    majors: ["Economics", "Political Studies", "Film"]
+  },
+  "Sarah Lawrence College": {
+    t: 57000, h: 18000, m: 7200, f: 2800,
+    a: 56,
+    r: "Top 40",
+    majors: ["Writing", "Theatre", "Psychology"]
+  },
+  "Macalester College": {
+    t: 58000, h: 17500, m: 7100, f: 2700,
+    a: 31,
+    r: "Top 40",
+    majors: ["Economics", "International Studies", "Political Science"]
+  },
+  "Carleton College": {
+    t: 58000, h: 17500, m: 7100, f: 2700,
+    a: 20,
+    r: "Top 40",
+    majors: ["Economics", "Political Science", "Computer Science"]
+  },
+  "Grinnell College": {
+    t: 56000, h: 17000, m: 6900, f: 2600,
+    a: 11,
+    r: "Top 40",
+    majors: ["Economics", "Political Science", "Biology"]
+  },
+  "Pomona College": {
+    t: 56000, h: 17500, m: 7100, f: 2700,
+    a: 9,
+    r: "Top 10",
+    majors: ["Economics", "Public Policy", "Neuroscience"]
+  },
+  "Claremont McKenna": {
+    t: 58000, h: 17500, m: 7100, f: 2700,
+    a: 13,
+    r: "Top 40",
+    majors: ["Economics", "Government", "International Relations"]
+  },
+  "Harvey Mudd College": {
+    t: 60000, h: 18000, m: 7200, f: 2800,
+    a: 18,
+    r: "Top 40",
+    majors: ["Engineering", "Computer Science", "Mathematics"]
+  },
+  "Pitzer College": {
+    t: 56000, h: 17000, m: 6900, f: 2600,
+    a: 18,
+    r: "Top 40",
+    majors: ["Environmental Analysis", "Psychology", "Sociology"]
+  },
+  "Scripps College": {
+    t: 56000, h: 17500, m: 7100, f: 2700,
+    a: 30,
+    r: "Top 40",
+    majors: ["Economics", "Psychology", "Politics"]
   }
 };
 
