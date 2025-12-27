@@ -2,6 +2,7 @@
 // Will be replaced with actual API calls later
 
 export const mockColleges = {
+  // Ivy League & Elite Private
   "Harvard University": {
     t: 59000, h: 20000, m: 7500, f: 3000,
     a: 4,
@@ -86,6 +87,8 @@ export const mockColleges = {
     r: "Top 20",
     majors: ["Economics", "Business", "Engineering"]
   },
+
+  // Top Private Universities
   "Rice University": {
     t: 56000, h: 17500, m: 7100, f: 2700,
     a: 9,
@@ -109,18 +112,6 @@ export const mockColleges = {
     a: 11,
     r: "Top 20",
     majors: ["Economics", "Business", "Finance"]
-  },
-  "UCLA": {
-    t: 46000, h: 18000, m: 7200, f: 2500,
-    a: 9,
-    r: "Top 20",
-    majors: ["Economics", "Business Economics", "Statistics"]
-  },
-  "UC Berkeley": {
-    t: 47000, h: 18000, m: 7200, f: 2500,
-    a: 11,
-    r: "Top 20",
-    majors: ["Economics", "Business Administration", "Data Science"]
   },
   "Georgetown University": {
     t: 62000, h: 19500, m: 7500, f: 3000,
@@ -152,24 +143,6 @@ export const mockColleges = {
     r: "Top 30",
     majors: ["Economics", "Business", "Finance"]
   },
-  "University of Michigan": {
-    t: 55000, h: 18000, m: 7000, f: 2500,
-    a: 18,
-    r: "Top 30",
-    majors: ["Finance", "Business", "Economics"]
-  },
-  "University of Virginia": {
-    t: 55000, h: 17000, m: 6900, f: 2500,
-    a: 17,
-    r: "Top 30",
-    majors: ["Commerce", "Economics", "Finance"]
-  },
-  "UNC Chapel Hill": {
-    t: 45000, h: 16000, m: 6800, f: 2300,
-    a: 19,
-    r: "Top 30",
-    majors: ["Business Administration", "Economics", "Finance"]
-  },
   "Wake Forest University": {
     t: 61000, h: 18500, m: 7300, f: 2900,
     a: 22,
@@ -194,11 +167,67 @@ export const mockColleges = {
     r: "Top 40",
     majors: ["Economics", "Business Administration", "Finance"]
   },
-  "Georgia Tech": {
-    t: 42000, h: 15000, m: 6600, f: 2200,
-    a: 17,
+  "Tulane University": {
+    t: 61000, h: 18500, m: 7300, f: 2900,
+    a: 11,
     r: "Top 40",
-    majors: ["Industrial Engineering", "Economics", "Analytics"]
+    majors: ["Finance", "Economics", "Business"]
+  },
+  "University of Miami": {
+    t: 56000, h: 17500, m: 7100, f: 2700,
+    a: 19,
+    r: "Top 40",
+    majors: ["Finance", "Business", "Economics"]
+  },
+  "Case Western Reserve": {
+    t: 58000, h: 17500, m: 7100, f: 2700,
+    a: 27,
+    r: "Top 40",
+    majors: ["Engineering", "Business", "Economics"]
+  },
+  "Lehigh University": {
+    t: 59000, h: 17500, m: 7100, f: 2700,
+    a: 37,
+    r: "Top 40",
+    majors: ["Engineering", "Business", "Economics"]
+  },
+  "Northeastern University": {
+    t: 58000, h: 18500, m: 7300, f: 2900,
+    a: 18,
+    r: "Top 40",
+    majors: ["Business", "Engineering", "Economics"]
+  },
+  "Rensselaer Polytechnic": {
+    t: 58000, h: 17500, m: 7100, f: 2700,
+    a: 53,
+    r: "Top 40",
+    majors: ["Engineering", "Business", "Economics"]
+  },
+  "Syracuse University": {
+    t: 56000, h: 17500, m: 7100, f: 2700,
+    a: 52,
+    r: "Top 40",
+    majors: ["Business", "Economics", "Finance"]
+  },
+  "Fordham University": {
+    t: 57000, h: 19000, m: 7400, f: 2900,
+    a: 54,
+    r: "Top 40",
+    majors: ["Finance", "Business", "Economics"]
+  },
+
+  // UC System
+  "UCLA": {
+    t: 46000, h: 18000, m: 7200, f: 2500,
+    a: 9,
+    r: "Top 20",
+    majors: ["Economics", "Business Economics", "Statistics"]
+  },
+  "UC Berkeley": {
+    t: 47000, h: 18000, m: 7200, f: 2500,
+    a: 11,
+    r: "Top 20",
+    majors: ["Economics", "Business Administration", "Data Science"]
   },
   "UC San Diego": {
     t: 46000, h: 17500, m: 7100, f: 2500,
@@ -224,11 +253,55 @@ export const mockColleges = {
     r: "Top 40",
     majors: ["Economics", "Statistics", "Business"]
   },
+  "UC Riverside": {
+    t: 43000, h: 16500, m: 6800, f: 2300,
+    a: 66,
+    r: "Top 40",
+    majors: ["Economics", "Business", "Finance"]
+  },
+  "UC Santa Cruz": {
+    t: 44000, h: 17000, m: 6900, f: 2400,
+    a: 47,
+    r: "Top 40",
+    majors: ["Economics", "Business", "Data Science"]
+  },
+  "UC Merced": {
+    t: 43000, h: 16000, m: 6700, f: 2200,
+    a: 89,
+    r: "Top 40",
+    majors: ["Economics", "Engineering", "Business"]
+  },
+
+  // Major State Flagships
+  "University of Michigan": {
+    t: 55000, h: 18000, m: 7000, f: 2500,
+    a: 18,
+    r: "Top 30",
+    majors: ["Finance", "Business", "Economics"]
+  },
+  "University of Virginia": {
+    t: 55000, h: 17000, m: 6900, f: 2500,
+    a: 17,
+    r: "Top 30",
+    majors: ["Commerce", "Economics", "Finance"]
+  },
+  "UNC Chapel Hill": {
+    t: 45000, h: 16000, m: 6800, f: 2300,
+    a: 19,
+    r: "Top 30",
+    majors: ["Business Administration", "Economics", "Finance"]
+  },
   "University of Florida": {
     t: 28000, h: 12000, m: 6000, f: 2000,
     a: 23,
     r: "Top 30",
     majors: ["Finance", "Business Administration", "Economics"]
+  },
+  "Georgia Tech": {
+    t: 42000, h: 15000, m: 6600, f: 2200,
+    a: 17,
+    r: "Top 40",
+    majors: ["Industrial Engineering", "Economics", "Analytics"]
   },
   "University of Texas Austin": {
     t: 42000, h: 14500, m: 6500, f: 2300,
@@ -272,30 +345,6 @@ export const mockColleges = {
     r: "Top 40",
     majors: ["Economics", "Business", "Finance"]
   },
-  "Tulane University": {
-    t: 61000, h: 18500, m: 7300, f: 2900,
-    a: 11,
-    r: "Top 40",
-    majors: ["Finance", "Economics", "Business"]
-  },
-  "University of Miami": {
-    t: 56000, h: 17500, m: 7100, f: 2700,
-    a: 19,
-    r: "Top 40",
-    majors: ["Finance", "Business", "Economics"]
-  },
-  "Florida State University": {
-    t: 26000, h: 11500, m: 5900, f: 2000,
-    a: 32,
-    r: "Top 40",
-    majors: ["Finance", "Business", "Economics"]
-  },
-  "Rutgers University": {
-    t: 39000, h: 14500, m: 6500, f: 2300,
-    a: 50,
-    r: "Top 40",
-    majors: ["Economics", "Business", "Finance"]
-  },
   "University of Maryland": {
     t: 41000, h: 15000, m: 6600, f: 2400,
     a: 44,
@@ -313,6 +362,80 @@ export const mockColleges = {
     a: 68,
     r: "Top 40",
     majors: ["Finance", "Business", "Economics"]
+  },
+  "University of Minnesota": {
+    t: 42000, h: 15500, m: 6700, f: 2400,
+    a: 75,
+    r: "Top 40",
+    majors: ["Economics", "Business", "Finance"]
+  },
+  "University of Georgia": {
+    t: 33000, h: 13500, m: 6300, f: 2100,
+    a: 42,
+    r: "Top 40",
+    majors: ["Economics", "Business", "Finance"]
+  },
+  "Clemson University": {
+    t: 37000, h: 13500, m: 6300, f: 2200,
+    a: 43,
+    r: "Top 40",
+    majors: ["Economics", "Business", "Engineering"]
+  },
+  "Virginia Tech": {
+    t: 36000, h: 13000, m: 6200, f: 2100,
+    a: 57,
+    r: "Top 40",
+    majors: ["Engineering", "Business", "Economics"]
+  },
+  "Texas A&M University": {
+    t: 40000, h: 14000, m: 6400, f: 2200,
+    a: 58,
+    r: "Top 40",
+    majors: ["Engineering", "Business", "Economics"]
+  },
+  "NC State University": {
+    t: 34000, h: 13000, m: 6200, f: 2100,
+    a: 47,
+    r: "Top 40",
+    majors: ["Engineering", "Business", "Economics"]
+  },
+  "University of South Carolina": {
+    t: 35000, h: 13500, m: 6300, f: 2100,
+    a: 64,
+    r: "Top 40",
+    majors: ["Business", "Economics", "Finance"]
+  },
+
+  // More State Universities
+  "Florida State University": {
+    t: 26000, h: 11500, m: 5900, f: 2000,
+    a: 32,
+    r: "Top 40",
+    majors: ["Finance", "Business", "Economics"]
+  },
+  "Rutgers University": {
+    t: 39000, h: 14500, m: 6500, f: 2300,
+    a: 50,
+    r: "Top 40",
+    majors: ["Economics", "Business", "Finance"]
+  },
+  "University of Connecticut": {
+    t: 40000, h: 14500, m: 6500, f: 2300,
+    a: 55,
+    r: "Top 40",
+    majors: ["Economics", "Business", "Finance"]
+  },
+  "University of Delaware": {
+    t: 38000, h: 14000, m: 6400, f: 2200,
+    a: 66,
+    r: "Top 40",
+    majors: ["Economics", "Business", "Finance"]
+  },
+  "University of Massachusetts Amherst": {
+    t: 37000, h: 14000, m: 6400, f: 2200,
+    a: 64,
+    r: "Top 40",
+    majors: ["Economics", "Business", "Finance"]
   },
   "Arizona State University": {
     t: 32000, h: 13000, m: 6200, f: 2100,
@@ -332,11 +455,23 @@ export const mockColleges = {
     r: "Top 40",
     majors: ["Economics", "Business", "Finance"]
   },
+  "Colorado State University": {
+    t: 33000, h: 13000, m: 6200, f: 2100,
+    a: 91,
+    r: "Top 40",
+    majors: ["Business", "Economics", "Finance"]
+  },
   "University of Oregon": {
     t: 39000, h: 14500, m: 6500, f: 2300,
     a: 86,
     r: "Top 40",
     majors: ["Economics", "Business", "Finance"]
+  },
+  "Oregon State University": {
+    t: 33000, h: 13000, m: 6200, f: 2100,
+    a: 93,
+    r: "Top 40",
+    majors: ["Business", "Engineering", "Economics"]
   },
   "Michigan State University": {
     t: 41000, h: 15000, m: 6600, f: 2300,
@@ -350,11 +485,307 @@ export const mockColleges = {
     r: "Top 40",
     majors: ["Economics", "Business", "Finance"]
   },
-  "University of Minnesota": {
-    t: 42000, h: 15500, m: 6700, f: 2400,
-    a: 75,
+  "University of Iowa": {
+    t: 33000, h: 13000, m: 6200, f: 2100,
+    a: 86,
     r: "Top 40",
     majors: ["Economics", "Business", "Finance"]
+  },
+  "University of Kansas": {
+    t: 31000, h: 12500, m: 6100, f: 2000,
+    a: 88,
+    r: "Top 40",
+    majors: ["Business", "Economics", "Finance"]
+  },
+  "Kansas State University": {
+    t: 29000, h: 12000, m: 6000, f: 2000,
+    a: 95,
+    r: "Top 40",
+    majors: ["Business", "Economics", "Engineering"]
+  },
+  "University of Nebraska": {
+    t: 30000, h: 12500, m: 6100, f: 2000,
+    a: 79,
+    r: "Top 40",
+    majors: ["Business", "Economics", "Finance"]
+  },
+  "University of Missouri": {
+    t: 31000, h: 12500, m: 6100, f: 2000,
+    a: 79,
+    r: "Top 40",
+    majors: ["Business", "Economics", "Finance"]
+  },
+  "University of Oklahoma": {
+    t: 29000, h: 12000, m: 6000, f: 2000,
+    a: 83,
+    r: "Top 40",
+    majors: ["Business", "Engineering", "Economics"]
+  },
+  "Oklahoma State University": {
+    t: 27000, h: 11500, m: 5900, f: 2000,
+    a: 70,
+    r: "Top 40",
+    majors: ["Business", "Engineering", "Economics"]
+  },
+  "University of Alabama": {
+    t: 32000, h: 13000, m: 6200, f: 2100,
+    a: 80,
+    r: "Top 40",
+    majors: ["Business", "Economics", "Finance"]
+  },
+  "Auburn University": {
+    t: 32000, h: 13000, m: 6200, f: 2100,
+    a: 71,
+    r: "Top 40",
+    majors: ["Engineering", "Business", "Economics"]
+  },
+  "University of Tennessee": {
+    t: 33000, h: 13000, m: 6200, f: 2100,
+    a: 68,
+    r: "Top 40",
+    majors: ["Business", "Economics", "Engineering"]
+  },
+  "University of Kentucky": {
+    t: 32000, h: 13000, m: 6200, f: 2100,
+    a: 95,
+    r: "Top 40",
+    majors: ["Business", "Economics", "Finance"]
+  },
+  "Louisiana State University": {
+    t: 31000, h: 12500, m: 6100, f: 2000,
+    a: 76,
+    r: "Top 40",
+    majors: ["Business", "Engineering", "Economics"]
+  },
+  "University of Arkansas": {
+    t: 28000, h: 12000, m: 6000, f: 2000,
+    a: 78,
+    r: "Top 40",
+    majors: ["Business", "Economics", "Finance"]
+  },
+  "Mississippi State University": {
+    t: 26000, h: 11500, m: 5900, f: 2000,
+    a: 75,
+    r: "Top 40",
+    majors: ["Business", "Engineering", "Economics"]
+  },
+  "University of Mississippi": {
+    t: 27000, h: 11500, m: 5900, f: 2000,
+    a: 88,
+    r: "Top 40",
+    majors: ["Business", "Economics", "Finance"]
+  },
+  "West Virginia University": {
+    t: 27000, h: 11500, m: 5900, f: 2000,
+    a: 84,
+    r: "Top 40",
+    majors: ["Business", "Engineering", "Economics"]
+  },
+  "University of Utah": {
+    t: 31000, h: 12500, m: 6100, f: 2000,
+    a: 62,
+    r: "Top 40",
+    majors: ["Business", "Engineering", "Economics"]
+  },
+  "Utah State University": {
+    t: 26000, h: 11000, m: 5800, f: 1900,
+    a: 90,
+    r: "Top 40",
+    majors: ["Business", "Engineering", "Economics"]
+  },
+  "University of Nevada Reno": {
+    t: 28000, h: 12000, m: 6000, f: 2000,
+    a: 86,
+    r: "Top 40",
+    majors: ["Business", "Economics", "Engineering"]
+  },
+  "University of New Mexico": {
+    t: 27000, h: 11500, m: 5900, f: 2000,
+    a: 96,
+    r: "Top 40",
+    majors: ["Business", "Economics", "Engineering"]
+  },
+  "University of Idaho": {
+    t: 28000, h: 11500, m: 5900, f: 2000,
+    a: 74,
+    r: "Top 40",
+    majors: ["Business", "Engineering", "Economics"]
+  },
+  "Washington State University": {
+    t: 31000, h: 12500, m: 6100, f: 2000,
+    a: 83,
+    r: "Top 40",
+    majors: ["Business", "Economics", "Engineering"]
+  },
+  "Boise State University": {
+    t: 26000, h: 11000, m: 5800, f: 1900,
+    a: 84,
+    r: "Top 40",
+    majors: ["Business", "Engineering", "Economics"]
+  },
+  "Montana State University": {
+    t: 27000, h: 11000, m: 5800, f: 1900,
+    a: 81,
+    r: "Top 40",
+    majors: ["Engineering", "Business", "Economics"]
+  },
+  "University of Montana": {
+    t: 28000, h: 11500, m: 5900, f: 2000,
+    a: 95,
+    r: "Top 40",
+    majors: ["Business", "Economics", "Finance"]
+  },
+  "University of Wyoming": {
+    t: 25000, h: 10500, m: 5700, f: 1900,
+    a: 96,
+    r: "Top 40",
+    majors: ["Business", "Engineering", "Economics"]
+  },
+  "University of North Dakota": {
+    t: 26000, h: 11000, m: 5800, f: 1900,
+    a: 88,
+    r: "Top 40",
+    majors: ["Business", "Engineering", "Economics"]
+  },
+  "South Dakota State University": {
+    t: 25000, h: 10500, m: 5700, f: 1900,
+    a: 92,
+    r: "Top 40",
+    majors: ["Engineering", "Business", "Economics"]
+  },
+  "University of South Dakota": {
+    t: 24000, h: 10500, m: 5700, f: 1900,
+    a: 99,
+    r: "Top 40",
+    majors: ["Business", "Economics", "Finance"]
+  },
+
+  // Regional State Universities
+  "SUNY Buffalo": {
+    t: 28000, h: 12500, m: 6100, f: 2000,
+    a: 68,
+    r: "Top 40",
+    majors: ["Business", "Engineering", "Economics"]
+  },
+  "SUNY Stony Brook": {
+    t: 28000, h: 12500, m: 6100, f: 2000,
+    a: 49,
+    r: "Top 40",
+    majors: ["Economics", "Business", "Engineering"]
+  },
+  "SUNY Binghamton": {
+    t: 28000, h: 12500, m: 6100, f: 2000,
+    a: 42,
+    r: "Top 40",
+    majors: ["Economics", "Business", "Finance"]
+  },
+  "Cal State Long Beach": {
+    t: 21000, h: 11000, m: 5800, f: 1800,
+    a: 41,
+    r: "Top 40",
+    majors: ["Business", "Economics", "Finance"]
+  },
+  "San Diego State": {
+    t: 22000, h: 11500, m: 5900, f: 1900,
+    a: 38,
+    r: "Top 40",
+    majors: ["Business", "Economics", "Finance"]
+  },
+  "Cal State Fullerton": {
+    t: 20000, h: 10500, m: 5700, f: 1800,
+    a: 67,
+    r: "Top 40",
+    majors: ["Business", "Economics", "Finance"]
+  },
+  "San Jose State": {
+    t: 21000, h: 11000, m: 5800, f: 1800,
+    a: 71,
+    r: "Top 40",
+    majors: ["Engineering", "Business", "Economics"]
+  },
+  "Cal Poly San Luis Obispo": {
+    t: 22000, h: 11500, m: 5900, f: 1900,
+    a: 30,
+    r: "Top 40",
+    majors: ["Engineering", "Business", "Economics"]
+  },
+  "University of Central Florida": {
+    t: 27000, h: 11500, m: 5900, f: 2000,
+    a: 41,
+    r: "Top 40",
+    majors: ["Business", "Engineering", "Economics"]
+  },
+  "Florida International": {
+    t: 26000, h: 11500, m: 5900, f: 2000,
+    a: 64,
+    r: "Top 40",
+    majors: ["Business", "Economics", "Finance"]
+  },
+  "University of South Florida": {
+    t: 27000, h: 11500, m: 5900, f: 2000,
+    a: 44,
+    r: "Top 40",
+    majors: ["Business", "Engineering", "Economics"]
+  },
+  "University of North Texas": {
+    t: 28000, h: 12000, m: 6000, f: 2000,
+    a: 79,
+    r: "Top 40",
+    majors: ["Business", "Economics", "Finance"]
+  },
+  "Texas Tech University": {
+    t: 29000, h: 12000, m: 6000, f: 2000,
+    a: 69,
+    r: "Top 40",
+    majors: ["Engineering", "Business", "Economics"]
+  },
+  "University of Houston": {
+    t: 30000, h: 12500, m: 6100, f: 2000,
+    a: 66,
+    r: "Top 40",
+    majors: ["Business", "Engineering", "Economics"]
+  },
+  "Georgia State University": {
+    t: 30000, h: 12500, m: 6100, f: 2000,
+    a: 67,
+    r: "Top 40",
+    majors: ["Business", "Economics", "Finance"]
+  },
+  "University of Louisville": {
+    t: 29000, h: 12000, m: 6000, f: 2000,
+    a: 82,
+    r: "Top 40",
+    majors: ["Business", "Engineering", "Economics"]
+  },
+  "University of Cincinnati": {
+    t: 30000, h: 12500, m: 6100, f: 2000,
+    a: 86,
+    r: "Top 40",
+    majors: ["Engineering", "Business", "Economics"]
+  },
+  "University of Akron": {
+    t: 27000, h: 11500, m: 5900, f: 2000,
+    a: 96,
+    r: "Top 40",
+    majors: ["Engineering", "Business", "Economics"]
+  },
+  "Wayne State University": {
+    t: 28000, h: 12000, m: 6000, f: 2000,
+    a: 75,
+    r: "Top 40",
+    majors: ["Business", "Engineering", "Economics"]
+  },
+  "Temple University": {
+    t: 33000, h: 13000, m: 6200, f: 2100,
+    a: 80,
+    r: "Top 40",
+    majors: ["Business", "Economics", "Finance"]
+  },
+  "Drexel University": {
+    t: 57000, h: 17500, m: 7100, f: 2700,
+    a: 80,
+    r: "Top 40",
+    majors: ["Engineering", "Business", "Economics"]
   }
 };
 
