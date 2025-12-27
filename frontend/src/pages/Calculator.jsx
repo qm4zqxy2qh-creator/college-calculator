@@ -18,11 +18,24 @@ const Calculator = () => {
     savings: ''
   });
 
+  const [collegeSearch, setCollegeSearch] = useState('');
+  const [showCollegeDropdown, setShowCollegeDropdown] = useState(false);
   const [results, setResults] = useState(null);
   const [alternatives, setAlternatives] = useState([]);
 
   const selectedCollege = mockColleges[formData.college];
   const availableMajors = selectedCollege ? selectedCollege.majors : [];
+
+  // Filter colleges based on search
+  const filteredColleges = Object.keys(mockColleges).filter(college =>
+    college.toLowerCase().includes(collegeSearch.toLowerCase())
+  );
+
+  const handleCollegeSelect = (college) => {
+    setFormData({...formData, college: college, major: ''});
+    setCollegeSearch(college);
+    setShowCollegeDropdown(false);
+  };
 
   const handleCalculate = (e) => {
     e.preventDefault();
