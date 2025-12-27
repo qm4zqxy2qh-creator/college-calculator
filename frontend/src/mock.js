@@ -641,13 +641,17 @@ export const findAlternatives = (selectedCollege, selectedMajor, healthStatus) =
 };
 
 // Match scholarships
-export const matchScholarships = (gpa, satScore, state, income) => {
+export const matchScholarships = (gpa, satScore, state, income, testOptional = false) => {
   const matches = mockScholarships.filter(scholarship => {
     // Check GPA
     if (gpa < scholarship.g) return false;
     
-    // Check SAT score
-    if (satScore < scholarship.sat) return false;
+    // Check SAT score - if test optional, only show scholarships with SAT <= 900 (low requirement)
+    if (testOptional) {
+      if (scholarship.sat > 900) return false;
+    } else {
+      if (satScore < scholarship.sat) return false;
+    }
     
     // Check income
     if (scholarship.maxIncome && income > scholarship.maxIncome) return false;
