@@ -135,20 +135,37 @@ const Calculator = () => {
           <Card className="bg-gradient-to-br from-slate-900/90 to-slate-900/50 backdrop-blur-sm border-slate-800/50 p-10 mb-10 shadow-2xl hover:shadow-emerald-500/5 transition-shadow duration-500">
             <form onSubmit={handleCalculate} className="space-y-8">
               <div className="grid md:grid-cols-2 gap-8">
-                <div className="space-y-3">
-                  <Label htmlFor="college" className="text-slate-200 text-base font-medium">Select College</Label>
-                  <Select value={formData.college} onValueChange={(value) => setFormData({...formData, college: value, major: ''})}>
-                    <SelectTrigger className="bg-slate-800/80 border-slate-700 text-white h-12 hover:border-emerald-500/50 transition-colors">
-                      <SelectValue placeholder="Choose a college" />
-                    </SelectTrigger>
-                    <SelectContent className="bg-slate-800 border-slate-700">
-                      {Object.keys(mockColleges).map((college) => (
-                        <SelectItem key={college} value={college} className="text-white">
-                          {college}
-                        </SelectItem>
-                      ))}
-                    </SelectContent>
-                  </Select>
+                <div className="space-y-3 relative">
+                  <Label htmlFor="college" className="text-slate-200 text-base font-medium">Select or Search College</Label>
+                  <div className="relative">
+                    <Input
+                      id="college"
+                      type="text"
+                      placeholder="Type to search colleges..."
+                      value={collegeSearch}
+                      onChange={(e) => {
+                        setCollegeSearch(e.target.value);
+                        setShowCollegeDropdown(true);
+                      }}
+                      onFocus={() => setShowCollegeDropdown(true)}
+                      className="bg-slate-800/80 border-slate-700 text-white h-12 hover:border-emerald-500/50 transition-colors"
+                      required
+                    />
+                    {showCollegeDropdown && filteredColleges.length > 0 && (
+                      <div className="absolute z-50 w-full mt-1 max-h-60 overflow-auto bg-slate-800 border border-slate-700 rounded-lg shadow-xl">
+                        {filteredColleges.slice(0, 10).map((college) => (
+                          <button
+                            key={college}
+                            type="button"
+                            onClick={() => handleCollegeSelect(college)}
+                            className="w-full text-left px-4 py-3 text-white hover:bg-slate-700 transition-colors border-b border-slate-700/50 last:border-b-0"
+                          >
+                            {college}
+                          </button>
+                        ))}
+                      </div>
+                    )}
+                  </div>
                 </div>
 
                 <div className="space-y-3">
