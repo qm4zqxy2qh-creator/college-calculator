@@ -96,12 +96,27 @@ const Scholarships = () => {
                     type="number"
                     min="400"
                     max="1600"
-                    placeholder="1200"
+                    placeholder={formData.testOptional ? "Not required" : "1200"}
                     value={formData.satScore}
                     onChange={(e) => setFormData({...formData, satScore: e.target.value})}
                     className="bg-slate-800/80 border-slate-700 text-white h-12 hover:border-emerald-500/50 transition-colors"
-                    required
+                    disabled={formData.testOptional}
+                    required={!formData.testOptional}
                   />
+                  <div className="flex items-center space-x-2 mt-2">
+                    <Checkbox
+                      id="testOptional"
+                      checked={formData.testOptional}
+                      onCheckedChange={(checked) => setFormData({...formData, testOptional: checked, satScore: ''})}
+                      className="border-slate-700"
+                    />
+                    <label
+                      htmlFor="testOptional"
+                      className="text-sm text-slate-400 cursor-pointer"
+                    >
+                      Test Optional (No SAT)
+                    </label>
+                  </div>
                 </div>
 
                 <div className="space-y-3">
