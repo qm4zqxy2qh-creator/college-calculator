@@ -277,9 +277,10 @@ const Calculator = () => {
                   <div className="space-y-6">
                     <div>
                       <p className="text-slate-400 mb-3 text-sm uppercase tracking-wide">Sticker Price (Annual)</p>
-                      <p className="text-5xl font-bold text-white mb-6">
+                      <p className="text-5xl font-bold text-white mb-2">
                         ${results.stickerPrice.toLocaleString()}
                       </p>
+                      <p className="text-sm text-slate-500">Total annual cost before aid</p>
                     </div>
                     <div className="space-y-4">
                       <div className="flex justify-between items-center p-3 bg-slate-800/50 rounded-lg">
@@ -298,34 +299,41 @@ const Calculator = () => {
                         <span className="text-slate-400">Fees</span>
                         <span className="text-slate-200 font-semibold">${results.breakdown.fees.toLocaleString()}</span>
                       </div>
+                      {results.totalScholarshipsGrants > 0 && (
+                        <div className="flex justify-between items-center p-3 bg-emerald-500/10 border border-emerald-500/30 rounded-lg">
+                          <span className="text-emerald-400 font-medium">- Scholarships & Grants</span>
+                          <span className="text-emerald-400 font-semibold">-${results.totalScholarshipsGrants.toLocaleString()}</span>
+                        </div>
+                      )}
                     </div>
                   </div>
 
                   <div className="space-y-6">
                     <div className="p-6 bg-gradient-to-br from-emerald-500/10 to-cyan-500/5 border border-emerald-500/20 rounded-xl">
                       <p className="text-slate-300 mb-3 text-sm uppercase tracking-wide">Your Net Cost (Annual)</p>
-                      <p className="text-5xl font-bold text-emerald-400 mb-8">
+                      <p className="text-5xl font-bold text-emerald-400 mb-2">
                         ${results.annualNetCost.toLocaleString()}
                       </p>
-                      <div className="space-y-4">
-                        <div className="p-4 bg-slate-900/50 rounded-lg">
-                          <p className="text-slate-400 mb-2 text-sm">4-Year Total</p>
-                          <p className="text-3xl font-semibold text-white">
-                            ${results.fourYearCost.toLocaleString()}
+                      <p className="text-sm text-slate-400">What you'll actually pay per year</p>
+                    </div>
+                    <div className="space-y-4">
+                      <div className="p-4 bg-slate-900/50 rounded-lg">
+                        <p className="text-slate-400 mb-2 text-sm">4-Year Total (Before Savings)</p>
+                        <p className="text-3xl font-semibold text-white">
+                          ${results.fourYearCost.toLocaleString()}
+                        </p>
+                      </div>
+                      {results.savings > 0 && (
+                        <div className="p-4 bg-slate-900/50 rounded-lg border-t-2 border-emerald-500/30">
+                          <p className="text-slate-400 mb-2 text-sm">After College Savings</p>
+                          <p className="text-3xl font-semibold text-emerald-400 mb-2">
+                            ${results.fourYearCostAfterSavings.toLocaleString()}
+                          </p>
+                          <p className="text-sm text-slate-500">
+                            (One-time savings applied: ${results.savings.toLocaleString()})
                           </p>
                         </div>
-                        {results.savings > 0 && (
-                          <div className="p-4 bg-slate-900/50 rounded-lg border-t-2 border-emerald-500/30">
-                            <p className="text-slate-400 mb-2 text-sm">After College Savings</p>
-                            <p className="text-3xl font-semibold text-emerald-400 mb-2">
-                              ${results.fourYearCostAfterSavings.toLocaleString()}
-                            </p>
-                            <p className="text-sm text-slate-500">
-                              (Savings applied: ${results.savings.toLocaleString()})
-                            </p>
-                          </div>
-                        )}
-                      </div>
+                      )}
                     </div>
                   </div>
                 </div>
