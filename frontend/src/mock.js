@@ -20,19 +20,19 @@ export const mockColleges = {
     t: 59000, h: 20000, m: 7500, f: 3000,
     a: 4,
     r: "Top 10",
-    majors: ["Economics", "Government", "Applied Math", "Statistics"]
+    majors: ["Business & Economics", "Social Sciences", "STEM", "Humanities"]
   },
   "Stanford University": {
     t: 61000, h: 19500, m: 7600, f: 2900,
     a: 4,
     r: "Top 10",
-    majors: ["Economics", "Management Science", "Engineering", "Computer Science"]
+    majors: ["Business & Economics", "STEM", "Social Sciences", "Arts & Media"]
   },
   "MIT": {
     t: 60000, h: 18500, m: 7300, f: 2800,
     a: 4,
     r: "Top 10",
-    majors: ["Economics", "Business Analytics", "Engineering", "Data Science"]
+    majors: ["STEM", "Business & Economics", "Social Sciences"]
   },
   "Yale University": {
     t: 60000, h: 19000, m: 7400, f: 2900,
