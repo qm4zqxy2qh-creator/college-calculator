@@ -1,6 +1,19 @@
 // Mock data for frontend development
 // Will be replaced with actual API calls later
 
+// Major Categories for easier selection
+export const majorCategories = {
+  "Business & Economics": ["Economics", "Finance", "Business Administration", "Accounting", "Marketing", "Management", "Business Analytics", "International Business"],
+  "STEM": ["Engineering", "Computer Science", "Mathematics", "Physics", "Chemistry", "Biology", "Data Science", "Statistics", "Applied Math"],
+  "Health Sciences": ["Nursing", "Pre-Med", "Public Health", "Health Administration", "Pharmacy", "Neuroscience"],
+  "Humanities": ["English", "History", "Philosophy", "Languages", "Classics", "Comparative Literature"],
+  "Social Sciences": ["Political Science", "Psychology", "Sociology", "Anthropology", "Government", "International Relations"],
+  "Arts & Media": ["Film", "Theatre", "Studio Art", "Music", "Media Studies", "Communications", "Journalism"],
+  "Agriculture & Environment": ["Environmental Science", "Environmental Studies", "Agriculture", "Forestry", "Marine Biology", "Marine Science"],
+  "Education": ["Education", "Teaching", "Early Childhood Education", "Special Education"],
+  "Public Policy & Law": ["Public Policy", "Public Administration", "Pre-Law", "Criminal Justice", "Diplomacy"]
+};
+
 export const mockColleges = {
   // Ivy League & Elite Private
   "Harvard University": {
