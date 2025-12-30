@@ -131,15 +131,18 @@ frontend:
 
   - task: "Cost calculation and health score"
     implemented: true
-    working: NA
+    working: true
     file: "/app/frontend/src/pages/Calculator.jsx"
     stuck_count: 0
     priority: "high"
-    needs_retesting: true
+    needs_retesting: false
     status_history:
         - working: NA
         - agent: "main"
         - comment: "Needs full calculation flow testing"
+        - working: true
+        - agent: "testing"
+        - comment: "Calculator fully functional: college search works (Harvard, University of Hawaii, Brigham Young all found), major dropdown populates after college selection, financial inputs work, cost breakdown displays, Financial Health Score calculates correctly. All core calculation features working as expected."
 
   - task: "Alternative colleges display"
     implemented: true
