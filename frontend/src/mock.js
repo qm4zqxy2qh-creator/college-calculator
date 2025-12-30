@@ -1407,6 +1407,620 @@ export const mockColleges = {
     a: 30,
     r: "Top 40",
     majors: ["Economics", "Psychology", "Politics"]
+  },
+  
+  // Additional Colleges - Batch 2
+  "University of Hawaii Manoa": {
+    t: 32000, h: 13000, m: 6200, f: 2100,
+    a: 58,
+    r: "Top 40",
+    majors: ["Business & Economics", "STEM", "Arts & Media"]
+  },
+  "University of Alaska Fairbanks": {
+    t: 26000, h: 11000, m: 5800, f: 1900,
+    a: 75,
+    r: "Top 40",
+    majors: ["STEM", "Agriculture & Environment", "Business & Economics"]
+  },
+  "Northern Arizona University": {
+    t: 28000, h: 12000, m: 6000, f: 2000,
+    a: 87,
+    r: "Top 40",
+    majors: ["Business & Economics", "Education", "Health Sciences"]
+  },
+  "New Mexico State University": {
+    t: 26000, h: 11500, m: 5900, f: 2000,
+    a: 68,
+    r: "Top 40",
+    majors: ["Agriculture & Environment", "STEM", "Business & Economics"]
+  },
+  "University of Nevada Las Vegas": {
+    t: 29000, h: 12500, m: 6100, f: 2000,
+    a: 84,
+    r: "Top 40",
+    majors: ["Business & Economics", "Arts & Media", "Health Sciences"]
+  },
+  "Weber State University": {
+    t: 22000, h: 10500, m: 5700, f: 1800,
+    a: 100,
+    r: "Top 40",
+    majors: ["Business & Economics", "Health Sciences", "Education"]
+  },
+  "Brigham Young University": {
+    t: 12000, h: 9500, m: 5200, f: 1600,
+    a: 53,
+    r: "Top 40",
+    majors: ["Business & Economics", "STEM", "Humanities"]
+  },
+  "Grand Canyon University": {
+    t: 35000, h: 13500, m: 6300, f: 2100,
+    a: 100,
+    r: "Top 40",
+    majors: ["Business & Economics", "Education", "Health Sciences"]
+  },
+  "Liberty University": {
+    t: 36000, h: 13500, m: 6300, f: 2100,
+    a: 50,
+    r: "Top 40",
+    majors: ["Business & Economics", "Education", "Health Sciences"]
+  },
+  "Regent University": {
+    t: 32000, h: 12500, m: 6100, f: 2000,
+    a: 94,
+    r: "Top 40",
+    majors: ["Business & Economics", "Public Policy & Law", "Education"]
+  },
+  "University of Tulsa": {
+    t: 46000, h: 15500, m: 6700, f: 2400,
+    a: 71,
+    r: "Top 40",
+    majors: ["STEM", "Business & Economics", "Arts & Media"]
+  },
+  "Oral Roberts University": {
+    t: 34000, h: 13000, m: 6200, f: 2100,
+    a: 72,
+    r: "Top 40",
+    majors: ["Business & Economics", "Education", "Health Sciences"]
+  },
+  "Wichita State University": {
+    t: 24000, h: 11000, m: 5800, f: 1900,
+    a: 96,
+    r: "Top 40",
+    majors: ["STEM", "Business & Economics", "Health Sciences"]
+  },
+  "Washburn University": {
+    t: 22000, h: 10500, m: 5700, f: 1800,
+    a: 99,
+    r: "Top 40",
+    majors: ["Business & Economics", "Public Policy & Law", "Health Sciences"]
+  },
+  "University of Nebraska Omaha": {
+    t: 25000, h: 11000, m: 5800, f: 1900,
+    a: 86,
+    r: "Top 40",
+    majors: ["Business & Economics", "STEM", "Education"]
+  },
+  "Truman State University": {
+    t: 24000, h: 10500, m: 5700, f: 1800,
+    a: 61,
+    r: "Top 40",
+    majors: ["Business & Economics", "Humanities", "Health Sciences"]
+  },
+  "Missouri State University": {
+    t: 24000, h: 11000, m: 5800, f: 1900,
+    a: 83,
+    r: "Top 40",
+    majors: ["Business & Economics", "Education", "Health Sciences"]
+  },
+  "Southeast Missouri State": {
+    t: 23000, h: 10500, m: 5700, f: 1800,
+    a: 87,
+    r: "Top 40",
+    majors: ["Business & Economics", "Education", "STEM"]
+  },
+  "Southern Illinois University": {
+    t: 27000, h: 11500, m: 5900, f: 2000,
+    a: 83,
+    r: "Top 40",
+    majors: ["Business & Economics", "STEM", "Arts & Media"]
+  },
+  "Northern Illinois University": {
+    t: 26000, h: 11500, m: 5900, f: 2000,
+    a: 56,
+    r: "Top 40",
+    majors: ["Business & Economics", "STEM", "Education"]
+  },
+  "Western Illinois University": {
+    t: 24000, h: 10500, m: 5700, f: 1800,
+    a: 56,
+    r: "Top 40",
+    majors: ["Business & Economics", "Education", "Social Sciences"]
+  },
+  "Ball State University": {
+    t: 28000, h: 12000, m: 6000, f: 2000,
+    a: 65,
+    r: "Top 40",
+    majors: ["Business & Economics", "Arts & Media", "Education"]
+  },
+  "Valparaiso University": {
+    t: 44000, h: 15000, m: 6600, f: 2400,
+    a: 91,
+    r: "Top 40",
+    majors: ["STEM", "Business & Economics", "Humanities"]
+  },
+  "University of Evansville": {
+    t: 42000, h: 14500, m: 6500, f: 2300,
+    a: 66,
+    r: "Top 40",
+    majors: ["Business & Economics", "STEM", "Health Sciences"]
+  },
+  "Bradley University": {
+    t: 38000, h: 14000, m: 6400, f: 2200,
+    a: 68,
+    r: "Top 40",
+    majors: ["STEM", "Business & Economics", "Health Sciences"]
+  },
+  "Illinois State University": {
+    t: 28000, h: 12000, m: 6000, f: 2000,
+    a: 85,
+    r: "Top 40",
+    majors: ["Education", "Business & Economics", "STEM"]
+  },
+  "Eastern Illinois University": {
+    t: 24000, h: 10500, m: 5700, f: 1800,
+    a: 56,
+    r: "Top 40",
+    majors: ["Education", "Business & Economics", "Arts & Media"]
+  },
+  "Western Michigan University": {
+    t: 29000, h: 12000, m: 6000, f: 2000,
+    a: 78,
+    r: "Top 40",
+    majors: ["Business & Economics", "STEM", "Aviation"]
+  },
+  "Central Michigan University": {
+    t: 27000, h: 11500, m: 5900, f: 2000,
+    a: 70,
+    r: "Top 40",
+    majors: ["Business & Economics", "Education", "Health Sciences"]
+  },
+  "Eastern Michigan University": {
+    t: 26000, h: 11500, m: 5900, f: 2000,
+    a: 79,
+    r: "Top 40",
+    majors: ["Business & Economics", "Education", "STEM"]
+  },
+  "Grand Valley State University": {
+    t: 27000, h: 11500, m: 5900, f: 2000,
+    a: 81,
+    r: "Top 40",
+    majors: ["Business & Economics", "Health Sciences", "STEM"]
+  },
+  "University of Toledo": {
+    t: 27000, h: 11500, m: 5900, f: 2000,
+    a: 95,
+    r: "Top 40",
+    majors: ["STEM", "Business & Economics", "Health Sciences"]
+  },
+  "Bowling Green State University": {
+    t: 28000, h: 12000, m: 6000, f: 2000,
+    a: 79,
+    r: "Top 40",
+    majors: ["Business & Economics", "Arts & Media", "Education"]
+  },
+  "Kent State University": {
+    t: 28000, h: 12000, m: 6000, f: 2000,
+    a: 85,
+    r: "Top 40",
+    majors: ["Business & Economics", "Arts & Media", "STEM"]
+  },
+  "Youngstown State University": {
+    t: 23000, h: 10500, m: 5700, f: 1800,
+    a: 68,
+    r: "Top 40",
+    majors: ["STEM", "Business & Economics", "Health Sciences"]
+  },
+  "Cleveland State University": {
+    t: 26000, h: 11500, m: 5900, f: 2000,
+    a: 87,
+    r: "Top 40",
+    majors: ["Business & Economics", "STEM", "Public Policy & Law"]
+  },
+  "Wright State University": {
+    t: 25000, h: 11000, m: 5800, f: 1900,
+    a: 95,
+    r: "Top 40",
+    majors: ["STEM", "Business & Economics", "Health Sciences"]
+  },
+  "Marshall University": {
+    t: 24000, h: 10500, m: 5700, f: 1800,
+    a: 77,
+    r: "Top 40",
+    majors: ["Business & Economics", "Health Sciences", "STEM"]
+  },
+  "Duquesne University": {
+    t: 44000, h: 14500, m: 6500, f: 2300,
+    a: 74,
+    r: "Top 40",
+    majors: ["Business & Economics", "Health Sciences", "Education"]
+  },
+  "Robert Morris University": {
+    t: 34000, h: 13000, m: 6200, f: 2100,
+    a: 85,
+    r: "Top 40",
+    majors: ["Business & Economics", "STEM", "Health Sciences"]
+  },
+  "Point Park University": {
+    t: 36000, h: 13500, m: 6300, f: 2100,
+    a: 67,
+    r: "Top 40",
+    majors: ["Arts & Media", "Business & Economics", "STEM"]
+  },
+  "La Salle University": {
+    t: 46000, h: 15500, m: 6700, f: 2400,
+    a: 81,
+    r: "Top 40",
+    majors: ["Business & Economics", "Health Sciences", "Education"]
+  },
+  "Saint Joseph's University": {
+    t: 48000, h: 16000, m: 6800, f: 2500,
+    a: 82,
+    r: "Top 40",
+    majors: ["Business & Economics", "Health Sciences", "Arts & Media"]
+  },
+  "Widener University": {
+    t: 50000, h: 16000, m: 6800, f: 2500,
+    a: 72,
+    r: "Top 40",
+    majors: ["STEM", "Business & Economics", "Health Sciences"]
+  },
+  "Rider University": {
+    t: 46000, h: 15500, m: 6700, f: 2400,
+    a: 72,
+    r: "Top 40",
+    majors: ["Business & Economics", "Arts & Media", "Education"]
+  },
+  "Monmouth University": {
+    t: 42000, h: 14500, m: 6500, f: 2300,
+    a: 81,
+    r: "Top 40",
+    majors: ["Business & Economics", "Arts & Media", "Health Sciences"]
+  },
+  "Fairleigh Dickinson University": {
+    t: 45000, h: 15000, m: 6600, f: 2400,
+    a: 85,
+    r: "Top 40",
+    majors: ["Business & Economics", "Health Sciences", "STEM"]
+  },
+  "Drew University": {
+    t: 52000, h: 16500, m: 6800, f: 2500,
+    a: 71,
+    r: "Top 40",
+    majors: ["Humanities", "Social Sciences", "Business & Economics"]
+  },
+  "Adelphi University": {
+    t: 44000, h: 15000, m: 6600, f: 2400,
+    a: 72,
+    r: "Top 40",
+    majors: ["Health Sciences", "Business & Economics", "Social Sciences"]
+  },
+  "Long Island University": {
+    t: 42000, h: 14500, m: 6500, f: 2300,
+    a: 83,
+    r: "Top 40",
+    majors: ["Health Sciences", "Business & Economics", "Arts & Media"]
+  },
+  "CUNY Baruch College": {
+    t: 18000, h: 14000, m: 6400, f: 2200,
+    a: 27,
+    r: "Top 40",
+    majors: ["Business & Economics", "Arts & Media", "Social Sciences"]
+  },
+  "CUNY Hunter College": {
+    t: 18000, h: 14000, m: 6400, f: 2200,
+    a: 37,
+    r: "Top 40",
+    majors: ["Health Sciences", "Social Sciences", "STEM"]
+  },
+  "CUNY City College": {
+    t: 18000, h: 14000, m: 6400, f: 2200,
+    a: 47,
+    r: "Top 40",
+    majors: ["STEM", "Business & Economics", "Social Sciences"]
+  },
+  "CUNY Brooklyn College": {
+    t: 18000, h: 14000, m: 6400, f: 2200,
+    a: 54,
+    r: "Top 40",
+    majors: ["Arts & Media", "Social Sciences", "Business & Economics"]
+  },
+  "CUNY Queens College": {
+    t: 18000, h: 14000, m: 6400, f: 2200,
+    a: 60,
+    r: "Top 40",
+    majors: ["Social Sciences", "STEM", "Arts & Media"]
+  },
+  "Marist College": {
+    t: 44000, h: 15000, m: 6600, f: 2400,
+    a: 42,
+    r: "Top 40",
+    majors: ["Business & Economics", "Arts & Media", "STEM"]
+  },
+  "Manhattan College": {
+    t: 48000, h: 16000, m: 6800, f: 2500,
+    a: 73,
+    r: "Top 40",
+    majors: ["STEM", "Business & Economics", "Education"]
+  },
+  "St. John's University": {
+    t: 46000, h: 15500, m: 6700, f: 2400,
+    a: 64,
+    r: "Top 40",
+    majors: ["Business & Economics", "Public Policy & Law", "Health Sciences"]
+  },
+  "Niagara University": {
+    t: 38000, h: 14000, m: 6400, f: 2200,
+    a: 84,
+    r: "Top 40",
+    majors: ["Business & Economics", "Education", "Health Sciences"]
+  },
+  "Canisius College": {
+    t: 40000, h: 14500, m: 6500, f: 2300,
+    a: 86,
+    r: "Top 40",
+    majors: ["Business & Economics", "Health Sciences", "STEM"]
+  },
+  "University at Albany SUNY": {
+    t: 26000, h: 11500, m: 5900, f: 2000,
+    a: 55,
+    r: "Top 40",
+    majors: ["Business & Economics", "Social Sciences", "STEM"]
+  },
+  "SUNY Oswego": {
+    t: 24000, h: 11000, m: 5800, f: 1900,
+    a: 55,
+    r: "Top 40",
+    majors: ["Business & Economics", "Arts & Media", "Education"]
+  },
+  "SUNY Plattsburgh": {
+    t: 24000, h: 11000, m: 5800, f: 1900,
+    a: 60,
+    r: "Top 40",
+    majors: ["Business & Economics", "Education", "Health Sciences"]
+  },
+  "SUNY Geneseo": {
+    t: 24000, h: 11000, m: 5800, f: 1900,
+    a: 67,
+    r: "Top 40",
+    majors: ["Business & Economics", "Humanities", "STEM"]
+  },
+  "SUNY New Paltz": {
+    t: 24000, h: 11000, m: 5800, f: 1900,
+    a: 45,
+    r: "Top 40",
+    majors: ["Arts & Media", "Business & Economics", "Education"]
+  },
+  "SUNY Purchase": {
+    t: 24000, h: 11000, m: 5800, f: 1900,
+    a: 44,
+    r: "Top 40",
+    majors: ["Arts & Media", "Humanities", "Social Sciences"]
+  },
+  "Sacred Heart University": {
+    t: 46000, h: 15500, m: 6700, f: 2400,
+    a: 68,
+    r: "Top 40",
+    majors: ["Business & Economics", "Health Sciences", "STEM"]
+  },
+  "University of Hartford": {
+    t: 44000, h: 14500, m: 6500, f: 2300,
+    a: 66,
+    r: "Top 40",
+    majors: ["Arts & Media", "Business & Economics", "STEM"]
+  },
+  "Central Connecticut State": {
+    t: 26000, h: 11500, m: 5900, f: 2000,
+    a: 70,
+    r: "Top 40",
+    majors: ["Business & Economics", "Education", "STEM"]
+  },
+  "Southern Connecticut State": {
+    t: 26000, h: 11500, m: 5900, f: 2000,
+    a: 77,
+    r: "Top 40",
+    majors: ["Health Sciences", "Education", "Business & Economics"]
+  },
+  "Western Connecticut State": {
+    t: 24000, h: 11000, m: 5800, f: 1900,
+    a: 85,
+    r: "Top 40",
+    majors: ["Business & Economics", "Arts & Media", "Health Sciences"]
+  },
+  "Eastern Connecticut State": {
+    t: 24000, h: 11000, m: 5800, f: 1900,
+    a: 68,
+    r: "Top 40",
+    majors: ["Business & Economics", "Education", "Social Sciences"]
+  },
+  "Plymouth State University": {
+    t: 28000, h: 12000, m: 6000, f: 2000,
+    a: 85,
+    r: "Top 40",
+    majors: ["Business & Economics", "Education", "Agriculture & Environment"]
+  },
+  "Keene State College": {
+    t: 26000, h: 11500, m: 5900, f: 2000,
+    a: 91,
+    r: "Top 40",
+    majors: ["Education", "STEM", "Arts & Media"]
+  },
+  "Southern New Hampshire University": {
+    t: 38000, h: 14000, m: 6400, f: 2200,
+    a: 92,
+    r: "Top 40",
+    majors: ["Business & Economics", "STEM", "Health Sciences"]
+  },
+  "Assumption University": {
+    t: 44000, h: 14500, m: 6500, f: 2300,
+    a: 77,
+    r: "Top 40",
+    majors: ["Business & Economics", "Health Sciences", "Social Sciences"]
+  },
+  "Merrimack College": {
+    t: 46000, h: 15500, m: 6700, f: 2400,
+    a: 82,
+    r: "Top 40",
+    majors: ["Business & Economics", "STEM", "Health Sciences"]
+  },
+  "Stonehill College": {
+    t: 48000, h: 16000, m: 6800, f: 2500,
+    a: 66,
+    r: "Top 40",
+    majors: ["Business & Economics", "Health Sciences", "Social Sciences"]
+  },
+  "Bentley University": {
+    t: 56000, h: 17500, m: 7100, f: 2700,
+    a: 38,
+    r: "Top 40",
+    majors: ["Business & Economics", "STEM", "Social Sciences"]
+  },
+  "Babson College": {
+    t: 56000, h: 17500, m: 7100, f: 2700,
+    a: 24,
+    r: "Top 40",
+    majors: ["Business & Economics", "STEM", "Social Sciences"]
+  },
+  "Suffolk University": {
+    t: 44000, h: 17000, m: 6900, f: 2600,
+    a: 90,
+    r: "Top 40",
+    majors: ["Business & Economics", "Public Policy & Law", "Arts & Media"]
+  },
+  "Emerson College": {
+    t: 52000, h: 18000, m: 7200, f: 2800,
+    a: 39,
+    r: "Top 40",
+    majors: ["Arts & Media", "Business & Economics", "Humanities"]
+  },
+  "Simmons University": {
+    t: 46000, h: 15500, m: 6700, f: 2400,
+    a: 87,
+    r: "Top 40",
+    majors: ["Health Sciences", "Business & Economics", "Social Sciences"]
+  },
+  "Roger Williams University": {
+    t: 42000, h: 14500, m: 6500, f: 2300,
+    a: 88,
+    r: "Top 40",
+    majors: ["Business & Economics", "STEM", "Public Policy & Law"]
+  },
+  "Bryant University": {
+    t: 48000, h: 16000, m: 6800, f: 2500,
+    a: 74,
+    r: "Top 40",
+    majors: ["Business & Economics", "STEM", "Health Sciences"]
+  },
+  "Salve Regina University": {
+    t: 44000, h: 14500, m: 6500, f: 2300,
+    a: 77,
+    r: "Top 40",
+    majors: ["Business & Economics", "Health Sciences", "Education"]
+  },
+  "Johnson & Wales University": {
+    t: 38000, h: 14000, m: 6400, f: 2200,
+    a: 80,
+    r: "Top 40",
+    majors: ["Business & Economics", "Arts & Media", "Health Sciences"]
+  },
+  "Champlain College": {
+    t: 44000, h: 14500, m: 6500, f: 2300,
+    a: 72,
+    r: "Top 40",
+    majors: ["STEM", "Business & Economics", "Arts & Media"]
+  },
+  "Saint Michael's College": {
+    t: 50000, h: 16000, m: 6800, f: 2500,
+    a: 84,
+    r: "Top 40",
+    majors: ["Business & Economics", "Humanities", "Social Sciences"]
+  },
+  "Norwich University": {
+    t: 46000, h: 15500, m: 6700, f: 2400,
+    a: 79,
+    r: "Top 40",
+    majors: ["STEM", "Business & Economics", "Public Policy & Law"]
+  },
+  "St. Lawrence University": {
+    t: 58000, h: 17500, m: 7100, f: 2700,
+    a: 44,
+    r: "Top 40",
+    majors: ["Social Sciences", "Humanities", "Agriculture & Environment"]
+  },
+  "Alfred University": {
+    t: 38000, h: 14000, m: 6400, f: 2200,
+    a: 60,
+    r: "Top 40",
+    majors: ["Arts & Media", "STEM", "Business & Economics"]
+  },
+  "Hobart and William Smith": {
+    t: 56000, h: 17000, m: 6900, f: 2600,
+    a: 58,
+    r: "Top 40",
+    majors: ["Social Sciences", "Humanities", "STEM"]
+  },
+  "Skidmore College": {
+    t: 58000, h: 17500, m: 7100, f: 2700,
+    a: 33,
+    r: "Top 40",
+    majors: ["Arts & Media", "Business & Economics", "Social Sciences"]
+  },
+  "University of Scranton": {
+    t: 48000, h: 16000, m: 6800, f: 2500,
+    a: 77,
+    r: "Top 40",
+    majors: ["Health Sciences", "Business & Economics", "STEM"]
+  },
+  "Elizabethtown College": {
+    t: 50000, h: 16000, m: 6800, f: 2500,
+    a: 87,
+    r: "Top 40",
+    majors: ["Health Sciences", "Business & Economics", "Education"]
+  },
+  "Gettysburg College": {
+    t: 58000, h: 17500, m: 7100, f: 2700,
+    a: 44,
+    r: "Top 40",
+    majors: ["Business & Economics", "Social Sciences", "Humanities"]
+  },
+  "Dickinson College": {
+    t: 58000, h: 17500, m: 7100, f: 2700,
+    a: 43,
+    r: "Top 40",
+    majors: ["Social Sciences", "Humanities", "STEM"]
+  },
+  "Franklin & Marshall College": {
+    t: 60000, h: 18000, m: 7200, f: 2800,
+    a: 31,
+    r: "Top 40",
+    majors: ["Business & Economics", "STEM", "Social Sciences"]
+  },
+  "Muhlenberg College": {
+    t: 56000, h: 17000, m: 6900, f: 2600,
+    a: 58,
+    r: "Top 40",
+    majors: ["Business & Economics", "Health Sciences", "Arts & Media"]
+  },
+  "Susquehanna University": {
+    t: 52000, h: 16500, m: 6800, f: 2500,
+    a: 72,
+    r: "Top 40",
+    majors: ["Business & Economics", "Arts & Media", "STEM"]
+  },
+  "Ursinus College": {
+    t: 56000, h: 17000, m: 6900, f: 2600,
+    a: 77,
+    r: "Top 40",
+    majors: ["STEM", "Business & Economics", "Social Sciences"]
   }
 };
 
